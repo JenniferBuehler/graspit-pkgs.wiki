@@ -22,7 +22,7 @@ Before you can start planning with the GraspIt simulator, you will need the Gras
 
 *If you do not have the graspit format for your robot:* 
 * You can generate a GraspIt format for your robot with the [urdf2graspit][urdf2graspit] package using your robot URDF description.    
-* You can try the [jaco example files][KinovaJaco] delivered in the directory [jaco_graspit_sample][jaco_graspit_sample] of this package.
+* You can try the Jaco example files delivered in the directory [jaco_graspit_sample][jaco_graspit_sample] of this package.
 However keep in mind that this is not an ideal hand to grasp, as the joints in the middle of the fingers are not actuated (the way they work cannot be simulated).
 It is planned to provide other example hands.
 * You can also try the hands which come in the ``$GRASPIT/models`` directory, or loading example worlds from the ``$GRASPIT/worlds`` directory.
@@ -54,8 +54,7 @@ interface to control the planner yourself. [This tutorial][APITutorial] will gui
 
 [graspit]: https://github.com/JenniferBuehler/graspit
 [graspit_README]: https://github.com/JenniferBuehler/graspit/blob/master/README.markdown
-[KinovaJaco]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Kinvoa-Jaco-arm-example
 [urdf2graspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/urdf2graspit
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
 [Installation]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation
 [APITutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API-Tutorial

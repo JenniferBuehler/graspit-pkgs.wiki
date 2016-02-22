@@ -11,7 +11,7 @@ the robot in the GraspIt format. The [urdf2graspit][urdf2graspit] package can be
 used to convert your robot from urdf.
 
 For this tutorial you are going to be using the example graspit files for the Kinova Jaco hand. 
-You can find them in the directory [jaco_arm/jaco_graspit_sample][jaco_graspit_sample]. 
+You can find them in the directory [jaco_graspit_sample][jaco_graspit_sample]. 
 
 *Important:* Make sure that you have set the *$GRASPIT* environment variable
 and added softlinks to the jaco graspit files as descibed in the [Installation][Installation].
@@ -110,6 +110,6 @@ This is going to be described in [the GraspIt! ROS services tutorial][ROSTutoria
 [grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API
 [GraspItSimulator]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
 [JacoGazeboControl]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Gazebo-plugins-for-controlling-the-joints
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
 [graspit_planner_jaco_example.launch]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/grasp_planning_graspit_ros/launch/graspit_planner_jaco_example.launch
 [graspit]: https://github.com/JenniferBuehler/graspit

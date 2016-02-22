@@ -36,23 +36,13 @@ The following catkin packages are required:
 - [household_objects_database](http://wiki.ros.org/household_objects_database), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database)
 - [household_objects_database_msgs](http://wiki.ros.org/household_objects_database_msgs), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database_msgs)
 - [object_recognition_msgs](http://wiki.ros.org/object_recognition_msgs)
-- [MoveIt!](http://moveit.ros.org/)
 - [roslint](http://wiki.ros.org/roslint) (only while the packages are still in beta)
 - My fork of [graspit](https://github.com/JenniferBuehler/graspit). This is my fork of the original graspit source. 
 - This repository itself: [graspit-pkgs](https://github.com/JenniferBuehler/graspit-pkgs)
 
 And if you would like to use the examples with the Jaco arm, you will also need:
 
-- [laser_filters](http://wiki.ros.org/laser_filters) [only for sensors_description needed by jaco_arm]
-- [openni_launch](http://wiki.ros.org/openni_launch) [only for sensors_description needed by jaco_arm]
-- [jaco_msgs][kinova_ros], the official Kinova jaco messages
-- [control_msgs](http://wiki.ros.org/control_msgs) [for jaco_arm/jaco_gazebo]
-
-*Note:* If you do not want to use the jaco arm examples, you may remove the following packages from graspit-pkgs:
-
-- jaco_arm
-- sensors_description
-
+- **TODO** The jaco package jaco_description
 
 **Install mandatory dependencies**
 
@@ -65,24 +55,12 @@ sudo apt-get install \
     ros-<distro>-household-objects-database-msgs \
     ros-<distro>-manipulation-msgs \
     ros-<distro>-object-recognition-msgs \
-    ros-<distro>-moveit-core \
-    ros-<distro>-moveit-planners-ompl \
-    ros-<distro>-moveit-fake-controller-manager \
-    ros-<distro>-moveit-simple-controller-manager \
     ros-<distro>-roslint
 ```
 
 **Install Jaco arm dependencies [optional]**
 
-```
-sudo apt-get install ros-<distro>-control-msgs ros-<distro>-laser-filters ros-<distro>-openni-launch
-cd <your-catkin-ws>/src
-git clone https://github.com/Kinovarobotics/kinova-ros.git
-
-```
-
-You may remove all packages except *jaco_msgs* from the Kinovarobotics repository if
-you like, as only *jaco_msgs* is required at this stage.
+**TODO**
 
 **Install graspit and graspit-pkgs**
 
@@ -111,7 +89,6 @@ set (BUILD_TESTS false)
 If you would like to build the test, you may need to compile the gtest libraries
 if you get a cmake error.
 See the bottom of the page for instructions on how to do this.
-
 
 
 **Compile**
@@ -163,7 +140,7 @@ ln -s <path-to: models/objects/YOUR\_OBJECT.xml>
 ln -s <path-to: models/objects/YOUR\_OBJECT.iv>
 ```
 
-For example, if you want to use the [example Jaco hand][KinovaJaco] provided with this package, you can use the
+For example, if you want to use the example Jaco hand provided with this package, you can use the
 example files in the directory [jaco_graspit_sample][jaco_graspit_sample]:
 
 ```
@@ -182,8 +159,6 @@ You can generate doxygen documentation for the following packages:
 ```
 catkin_make grasp_planning_graspit_doc
 catkin_make grasp_planning_graspit_ros_doc
-catkin_make jaco_joints_doc
-catkin_make jaco_gazebo_doc
 ```
 
 the documentation will be generated in the directories:
@@ -214,12 +189,9 @@ and libgtest_main.a to your /usr/lib folder
 [ros_control]: http://wiki.ros.org/ros_control
 [gazebo_ros_control]: http://wiki.ros.org/gazebo_ros_control
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
-[KinovaJaco]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Kinvoa-Jaco-arm-example
-[jaco_joints]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_joints
 [VelocityPositionControllers]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Controlling-joints-with-velocity-commands
-[jaco_gazebo]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_gazebo
 [grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit
 [install_only_cmake]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation-without-ROS 
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
 [kinova_ros]: https://github.com/Kinovarobotics/kinova-ros

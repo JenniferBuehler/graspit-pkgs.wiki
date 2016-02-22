@@ -177,6 +177,6 @@ for planning. See [this tutorial][GraspItSimulator] for more details.
 [grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API
 [GraspItSimulator]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
 [JacoGazeboControl]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Gazebo-plugins-for-controlling-the-joints
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
 [graspit_planner_jaco_example.launch]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/grasp_planning_graspit_ros/launch/graspit_planner_jaco_example.launch
 [GraspPlanning.srv]: https://github.com/ros-interactive-manipulation/manipulation_msgs/blob/hydro-devel/srv/GraspPlanning.srv

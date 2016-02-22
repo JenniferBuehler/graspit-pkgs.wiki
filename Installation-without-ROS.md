@@ -106,7 +106,7 @@ ln -s <path-to: models/objects/YOUR\_OBJECT.xml>
 ln -s <path-to: models/objects/YOUR\_OBJECT.iv>
 ```
 
-For example, if you want to use the [example Jaco hand][KinovaJaco] provided with this repository, you can use the
+For example, if you want to use the example Jaco hand provided with this repository, you can use the
 example files in the directory [jaco_graspit_sample][jaco_graspit_sample]:
 
 ```
@@ -146,5 +146,4 @@ and libgtest_main.a to your /usr/lib folder
 [install_with_catkin]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation 
 [graspit]: https://github.com/JenniferBuehler/graspit
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
-[KinovaJaco]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Kinvoa-Jaco-arm-example
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample

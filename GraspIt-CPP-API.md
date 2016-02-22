@@ -44,10 +44,12 @@ Before you can use the planner on your robot, you need to convert it from URDF t
 
 It is also important that you adjust your robot's Eigengrasps, as the current source uses the GraspIt! Eigengrasp planner to plan for grasps. See also the [urdf2graspit](https://github.com/JenniferBuehler/graspit-pkgs/wiki/urdf2graspit) package for comments on this. The Eigengrasps must load from within your GraspIt! robot XML file.
  
-Simple example files can also be found for the Kinova Jaco hand in [here](https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample).
+Simple example files can also be found for the Kinova Jaco hand in [here][jaco_graspit_sample].
 
 The contact points in the jaco example files (and others generated with urdf2graspit)  may still not be optimal, so the grasp planning may not work perfectly. This is an issue which I will look into.
 
 ### ROS Wrapper
 
 You may also be interested in the ROS wrapper for this API which you can find in [grasp\_planning\_graspit\_ros](https://github.com/JenniferBuehler/graspit-pkgs/wiki/grasp_planning_graspit_ros). It contains sample code to access the interface and also offers ROS services and some launch files which will make it easier for you to get started.
+
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
