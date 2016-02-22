@@ -50,15 +50,15 @@ including a link to [this tutorial to use the C++ API][grasp_planning_graspit_tu
 
 
 
-[KinovaJaco]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Kinvoa-Jaco-arm-example
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/jb-ros-packs/tree/master/jaco_arm/jaco_graspit_sample
-[urdf2graspit]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/urdf2graspit
-[jaco_description_README]: https://github.com/JenniferBuehler/jb-ros-packs/blob/master/jaco_arm/jaco_description/README.md
-[urdf2graspit_tutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Conversion-with-urdf2graspit
-[grasp_planning_graspit]: https://github.com/JenniferBuehler/jb-ros-packs/tree/master/grasp_planning_graspit 
-[grasp_planning_graspit_wiki]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/GraspIt-CPP-API
-[grasp_planning_graspit_tutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/GraspIt-CPP-API-Tutorial
-[grasp_planning_graspit_exe_tutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Eigengrasp-planner-example
-[grasp_planning_graspit_ros]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/grasp_planning_graspit_ros
-[grasp_planning_graspit_ros_tutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/GraspIt-API-ROS-Wrapper
-[graspit_simulator_tutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/The-Graspit-simulator
+[KinovaJaco]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Kinvoa-Jaco-arm-example
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
+[urdf2graspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/urdf2graspit
+[jaco_description_README]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/jaco_arm/jaco_description/README.md
+[urdf2graspit_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Conversion-with-urdf2graspit
+[grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit 
+[grasp_planning_graspit_wiki]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API
+[grasp_planning_graspit_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API-Tutorial
+[grasp_planning_graspit_exe_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Eigengrasp-planner-example
+[grasp_planning_graspit_ros]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/grasp_planning_graspit_ros
+[grasp_planning_graspit_ros_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-API-ROS-Wrapper
+[graspit_simulator_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator

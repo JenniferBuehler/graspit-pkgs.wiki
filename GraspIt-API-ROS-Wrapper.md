@@ -163,20 +163,20 @@ You may also use the original GraspIt! simulator executable *graspit_simulator*
 for planning. See [this tutorial][GraspItSimulator] for more details.
 
 
-[Home]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Home
-[Installation]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Installation
-[install_only_cmake]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Installation-without-ROS 
-[GettingStarted]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Getting-started
-[IntroTutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Eigengrasp-planner-example
-[APITutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/GraspIt-CPP-API-Tutorial
-[ROSTutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/GraspIt-API-ROS-Wrapper
-[Jaco]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Kinvoa-Jaco-arm-example
-[Urdf2graspitTut]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Conversion-with-urdf2graspit
-[urdf2graspit]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/urdf2graspit
-[grasp_planning_graspit_ros]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/grasp_planning_graspit_ros
-[grasp_planning_graspit]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/GraspIt-CPP-API
-[GraspItSimulator]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/The-Graspit-simulator
-[JacoGazeboControl]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Gazebo-plugins-for-controlling-the-joints
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/jb-ros-packs/tree/master/jaco_arm/jaco_graspit_sample
-[graspit_planner_jaco_example.launch]: https://github.com/JenniferBuehler/jb-ros-packs/blob/master/grasp_planning_graspit_ros/launch/graspit_planner_jaco_example.launch
+[Home]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Home
+[Installation]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation
+[install_only_cmake]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation-without-ROS 
+[GettingStarted]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Getting-started
+[IntroTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Eigengrasp-planner-example
+[APITutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API-Tutorial
+[ROSTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-API-ROS-Wrapper
+[Jaco]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Kinvoa-Jaco-arm-example
+[Urdf2graspitTut]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Conversion-with-urdf2graspit
+[urdf2graspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/urdf2graspit
+[grasp_planning_graspit_ros]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/grasp_planning_graspit_ros
+[grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API
+[GraspItSimulator]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
+[JacoGazeboControl]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Gazebo-plugins-for-controlling-the-joints
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
+[graspit_planner_jaco_example.launch]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/grasp_planning_graspit_ros/launch/graspit_planner_jaco_example.launch
 [GraspPlanning.srv]: https://github.com/ros-interactive-manipulation/manipulation_msgs/blob/hydro-devel/srv/GraspPlanning.srv

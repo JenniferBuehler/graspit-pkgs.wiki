@@ -1,10 +1,10 @@
-The package [grasp\_planning\_graspit\_ros](https://github.com/JenniferBuehler/jb-ros-packs/tree/master/grasp_planning_graspit_ros) is a ROS Wrapper for the GraspIt! C++ API in the package [grasp\_planning\_graspit](https://github.com/JenniferBuehler/jb-ros-packs/tree/master/grasp_planning_graspit). 
+The package [grasp\_planning\_graspit\_ros](https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit_ros) is a ROS Wrapper for the GraspIt! C++ API in the package [grasp\_planning\_graspit](https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit). 
 
 Several ROS services are provided to access the code in the C++ API. They all run from within the *GraspItServices* class (find API in the docs folder).
 
 ### Tutorial
 
-On [this wiki page](https://github.com/JenniferBuehler/jb-ros-packs/wiki/GraspIt-API-ROS-Wrapper) you can find a tutorial on how to use the ROS service. It includes instructions on how to set up a GraspIt! database and run the planner on models in it, using the [example Jaco hand](https://github.com/JenniferBuehler/jb-ros-packs/wiki/Kinvoa-Jaco-arm-example). 
+On [this wiki page](https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-API-ROS-Wrapper) you can find a tutorial on how to use the ROS service. It includes instructions on how to set up a GraspIt! database and run the planner on models in it, using the [example Jaco hand](https://github.com/JenniferBuehler/graspit-pkgs/wiki/Kinvoa-Jaco-arm-example). 
 
 ### About the provided ROS services
 

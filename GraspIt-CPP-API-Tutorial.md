@@ -239,9 +239,9 @@ You can get the complete source code in
 You may now want to try out your own robot, but you don't have the GraspIt files for it? Follow the
 [urdf2graspit tutorial][urdf2graspitTutorial] to see how you can convert a robot from URDF to GraspIt.
 
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/jb-ros-packs/tree/master/jaco_arm/jaco_graspit_sample
-[Installation]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Installation
-[InstallationCMake]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Installation-without-ROS 
-[tutorial]: https://github.com/JenniferBuehler/jb-ros-packs/blob/master/grasp_planning_graspit/tutorial/
-[simple_planning_tutorial.cpp]: https://github.com/JenniferBuehler/jb-ros-packs/blob/master/grasp_planning_graspit/tutorial/src/simple_planning_tutorial.cpp
-[urdf2graspitTutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Conversion-with-urdf2graspit
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
+[Installation]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation
+[InstallationCMake]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation-without-ROS 
+[tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/grasp_planning_graspit/tutorial/
+[simple_planning_tutorial.cpp]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/grasp_planning_graspit/tutorial/src/simple_planning_tutorial.cpp
+[urdf2graspitTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Conversion-with-urdf2graspit

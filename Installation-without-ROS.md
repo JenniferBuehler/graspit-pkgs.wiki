@@ -142,9 +142,9 @@ and libgtest_main.a to your /usr/lib folder
 
 ``sudo cp *.a /usr/lib``
 
-[grasp_planning_graspit]: https://github.com/JenniferBuehler/jb-ros-packs/tree/master/grasp_planning_graspit
-[install_with_catkin]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Installation 
+[grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit
+[install_with_catkin]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation 
 [graspit]: https://github.com/JenniferBuehler/graspit
-[GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/The-Graspit-simulator
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/jb-ros-packs/tree/master/jaco_arm/jaco_graspit_sample
-[KinovaJaco]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Kinvoa-Jaco-arm-example
+[GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
+[KinovaJaco]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Kinvoa-Jaco-arm-example

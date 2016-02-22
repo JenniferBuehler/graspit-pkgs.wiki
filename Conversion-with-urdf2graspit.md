@@ -1,4 +1,4 @@
-GraspIt! requires a special xml format to read the robot files. GraspIt maintains an internal representation of the robot with the Denavit-Hartenberg parameters, to which you need to convert your URDF model. You can use the package [urdf2graspit](https://github.com/JenniferBuehler/jb-ros-packs/wiki/urdf2graspit) to convert your URDF to Denavit-Hartenberg and the the GraspIt! format.
+GraspIt! requires a special xml format to read the robot files. GraspIt maintains an internal representation of the robot with the Denavit-Hartenberg parameters, to which you need to convert your URDF model. You can use the package [urdf2graspit](https://github.com/JenniferBuehler/graspit-pkgs/wiki/urdf2graspit) to convert your URDF to Denavit-Hartenberg and the the GraspIt! format.
 
 ### Preparation: Get your URDF file
 

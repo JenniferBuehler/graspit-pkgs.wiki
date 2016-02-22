@@ -16,7 +16,7 @@ There is also a ROS node which does the whole job, given a URDF file and the nam
 
 # Usage
 
-Refer to [this tutorial](https://github.com/JenniferBuehler/jb-ros-packs/wiki/Conversion-with-urdf2graspit) for instructions on how to do the conversion from urdf to graspit format.
+Refer to [this tutorial](https://github.com/JenniferBuehler/graspit-pkgs/wiki/Conversion-with-urdf2graspit) for instructions on how to do the conversion from urdf to graspit format.
 
 # EigenGrasp notes
 

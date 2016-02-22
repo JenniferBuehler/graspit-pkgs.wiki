@@ -54,8 +54,8 @@ interface to control the planner yourself. [This tutorial][APITutorial] will gui
 
 [graspit]: https://github.com/JenniferBuehler/graspit
 [graspit_README]: https://github.com/JenniferBuehler/graspit/blob/master/README.markdown
-[KinovaJaco]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Kinvoa-Jaco-arm-example
-[urdf2graspit]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/urdf2graspit
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/jb-ros-packs/tree/master/jaco_arm/jaco_graspit_sample
-[Installation]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/Installation
-[APITutorial]: https://github.com/JenniferBuehler/jb-ros-packs/wiki/GraspIt-CPP-API-Tutorial
+[KinovaJaco]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Kinvoa-Jaco-arm-example
+[urdf2graspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/urdf2graspit
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_arm/jaco_graspit_sample
+[Installation]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation
+[APITutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API-Tutorial
