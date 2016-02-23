@@ -1,15 +1,6 @@
-You may install only the [grasp_planning_graspit][grasp_planning_graspit] package using
+You can install **only** the [grasp_planning_graspit][grasp_planning_graspit] package using
 cmake. If you want to use any of the other packages, you will need with ROS and
 should instead use [the install instructions with catkin][install_with_catkin].
-
-The library *libgrasp_planning_graspit.so* compiled in package
-[grasp_planning_graspit][grasp_planning_graspit] includes
-all the GraspIt! code. No headers or libraries from the original GraspIt! code are
-required. This also means that you should not link *libgrasp_planning_graspit.so* to 
-another library which links original GraspIt! code already, such as my [graspit fork][graspit_fork].
-However, you *may* use the graspit fork instead (and not compile the GraspIt! code
-into *libgrasp_planning_graspit.so*), in which case you need to compile
-with cmake -DBUILD_GRASPIT:BOOL=false.
 
 ### Step 1. Install required system packages
 
@@ -34,33 +25,17 @@ Additionally, at the moment the libraries still depend on boost, though this may
 
 ### Step 2. Building with cmake 
 
-Compile dependencies and grasp_planning_graspit with cmake.
+You now can compile grasp_planning_graspit with cmake.
 
-**Install graspit**
-
-You will need to compile and install [graspit][graspit] first.
-
-You may not want to build the gtests. To remove building the
-tests, set the follwing line in ``<graspit-dir>/CMakeLists.txt``:
-
-```cmake
-set (BUILD_TESTS false)
-```
-
-If you would like to build the test, you may need to compile the gtest libraries
-if you get a cmake error.
-See the bottom of the page for instructions on how to do this.
-
-```
-cd <graspit-dir>
-mkdir build
-cd build
-cmake -DCMAKE_INSTALL_PREFIX=<graspit-install-location> ..
-make
-make install
-```
-
-**Compile grasp_planning_graspit**
+The library *libgrasp_planning_graspit.so* compiled in package
+[grasp_planning_graspit][grasp_planning_graspit] includes
+all the GraspIt! code. No headers or libraries from the original GraspIt! source are
+required. This also means that you should not link *libgrasp_planning_graspit.so* to 
+another library which links to original GraspIt! code already, such as 
+the library in my [graspit fork][graspit_fork].
+However, you *may* use the graspit fork instead (and not compile the GraspIt! code
+into *libgrasp_planning_graspit.so*), in which case you need to compile
+with cmake -DBUILD_GRASPIT:BOOL=false.
 
 ```
 cd <grasp_planning_graspit-dir>
@@ -136,20 +111,6 @@ you can then find the documentation in your build directory.
 
 When installing the packages, the documentation will install into the SHARE destination.
 
-
-### Appendix: Compiling gtest library
-
-```
-sudo apt-get install libgtest-dev
-cd /usr/src/gtest
-sudo cmake CMakeLists.txt
-sudo make
-```
-
-Then, you will still need to copy or symlink libgtest.a
-and libgtest_main.a to your /usr/lib folder
-
-``sudo cp *.a /usr/lib``
 
 [grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit
 [install_with_catkin]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation 
