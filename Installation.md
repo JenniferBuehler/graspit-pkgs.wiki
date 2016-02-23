@@ -1,4 +1,3 @@
-
 You have two options on how to use the packages provided:
 
 1. Install all included packages and compile with catkin
@@ -37,12 +36,11 @@ The following catkin packages are required:
 - [household_objects_database_msgs](http://wiki.ros.org/household_objects_database_msgs), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database_msgs)
 - [object_recognition_msgs](http://wiki.ros.org/object_recognition_msgs)
 - [roslint](http://wiki.ros.org/roslint) (only while the packages are still in beta)
-- My fork of [graspit](https://github.com/JenniferBuehler/graspit). This is my fork of the original graspit source. 
 - This repository itself: [graspit-pkgs](https://github.com/JenniferBuehler/graspit-pkgs)
 
 And if you would like to use the examples with the Jaco arm, you will also need:
 
-- **TODO** The jaco package jaco_description
+- **TODO** The jaco package jaco_description which is needed for urdf2graspit tutorial
 
 **Install mandatory dependencies**
 
@@ -62,13 +60,12 @@ sudo apt-get install \
 
 **TODO**
 
-**Install graspit and graspit-pkgs**
+**Install graspit-pkgs**
 
 Add the following git repositories to your catkin workspace:
 
 ```
 cd <your-catkin-ws>/src
-git clone https://github.com/JenniferBuehler/graspit.git
 git clone https://github.com/JenniferBuehler/graspit-pkgs.git
 ```
 
@@ -76,6 +73,16 @@ git clone https://github.com/JenniferBuehler/graspit-pkgs.git
 may also clone the repositories elsewhere and then create a softlink to the main folders
 in your catkin source directory:    
 ``ln -s <path to graspit-pkgs>`` 
+
+
+*Important to know:* The library *libgrasp_planning_graspit.so* which is build here
+will clash with the library built in [my graspit fork][graspit_fork]. So you 
+may not link both of these libraries into some target.
+The reason for this is that the GraspIt! code is
+actually compiled statically into *libgrasp_planning_graspit*. There is a way around
+this, which is described in the instructions for 
+[building grasp_planning_graspit with cmake][install_only_cmake].
+
 
 **Check GTest building**
 
@@ -185,7 +192,7 @@ and libgtest_main.a to your /usr/lib folder
 ``sudo cp *.a /usr/lib``
 
 
-
+[graspit_fork]: https://github.com/JenniferBuehler/graspit
 [ros_control]: http://wiki.ros.org/ros_control
 [gazebo_ros_control]: http://wiki.ros.org/gazebo_ros_control
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros

@@ -2,6 +2,15 @@ You may install only the [grasp_planning_graspit][grasp_planning_graspit] packag
 cmake. If you want to use any of the other packages, you will need with ROS and
 should instead use [the install instructions with catkin][install_with_catkin].
 
+The library *libgrasp_planning_graspit.so* compiled in package
+[grasp_planning_graspit][grasp_planning_graspit] includes
+all the GraspIt! code. No headers or libraries from the original GraspIt! code are
+required. This also means that you should not link *libgrasp_planning_graspit.so* to 
+another library which links original GraspIt! code already, such as my [graspit fork][graspit_fork].
+However, you *may* use the graspit fork instead (and not compile the GraspIt! code
+into *libgrasp_planning_graspit.so*), in which case you need to compile
+with cmake -DBUILD_GRASPIT:BOOL=false.
+
 ### Step 1. Install required system packages
 
 Following system libraries are required:
@@ -147,3 +156,4 @@ and libgtest_main.a to your /usr/lib folder
 [graspit]: https://github.com/JenniferBuehler/graspit
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
 [jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
+[graspit_fork]: https://github.com/JenniferBuehler/graspit
