@@ -16,11 +16,26 @@ Following system libraries are required:
 
 For example, if you are on Ubuntu/Debian, install them with:
 
-``sudo apt-get install libsoqt4-dev libcoin80-dev libqt4-dev libblas-dev liblapack-dev libqhull-dev libeigen3-dev``
+```
+sudo apt-get install \
+    libsoqt4-dev \
+    libcoin80-dev \
+    libqt4-dev \
+    libblas-dev \
+    liblapack-dev \
+    libqhull-dev \
+    libeigen3-dev
+```
 
 Additionally, at the moment the libraries still depend on boost, though this may be moved to c++11 in due time. Meanwhile, install boost dependencies with:
 
-``sudo apt-get install libboost-filesystem-dev libboost-system-dev libboost-thread-dev libboost-program-options-dev``
+```
+sudo apt-get install \
+    libboost-filesystem-dev \
+    libboost-system-dev \
+    libboost-thread-dev \
+    libboost-program-options-dev
+```
 
 
 ### Step 2. Building with cmake 
@@ -47,56 +62,16 @@ make
 make install
 ```
 
+The process may take a while because it compiles the complete GraspIt! source into
+a static library as well (unless you do ``-DBUILD_GRASPIT:BOOL=false`` as per comment above).
+
+
 ### Step 3. Setting up GraspIt!
 
 If you want to use the original GraspIt! simulator to inspect results as described in [this tutorial][GraspitSimulatorTutorial],
 or if you want to load graspit *world files*, you will need to set up GraspIt! first.
 
-**1. Create environment variable**
-
-You will need to create an environment variable called GRASPIT to point to the root folder of the [graspit][graspit] repository.
-
-```
-echo "export GRASPIT=<graspit-install-location>/share" >> ~/.bashrc    
-source ~/.bashrc
-```
-
-**2. Soft-link your robot files**
-
-You will also need to add a soft link to your robots graspit files in the $GRASPIT directory.
-Your robots graspit files should be organised in the same directory structure as the models/ and worlds/ directories in the $GRASPIT directory:
-
-- models/robots/YOUR\_ROBOT
-   - eigen: contains eigen.xml    
-   - iv: contains all inventor geometry folders    
-   - YOUR\_ROBOT.xml    
-   - virtual: contains contacts.vgr      
-- worlds: 
-    - YOUR\_ROBOT\_world.xml
-
-All your GraspIt robot, model and world files must be located in the *models* and *world*
-directories in the *$GRASPIT* directory. It is enough if you create soft links to your
-robot directory models/robots/YOUR\_ROBOT in the folder *$GRASPIT/models/robots*
-(same for your objects which belong into *$GRASPIT/models/objects*).
-
-```
-cd $GRASPIT/models/robots
-ln -s <path-to: models/robots/YOUR\_ROBOT>
-cd $GRASPIT/models/objects
-ln -s <path-to: models/objects/YOUR\_OBJECT.xml>
-ln -s <path-to: models/objects/YOUR\_OBJECT.iv>
-```
-
-For example, if you want to use the example Jaco hand provided with this repository, you can use the
-example files in the directory [jaco_graspit_sample][jaco_graspit_sample]:
-
-```
-cd $GRASPIT/models/robots/
-ln -s <path-to-jaco_graspit_sample>/models/robots/jaco_robot/
-cd $GRASPIT/models/objects/
-ln -s <path-to-jaco_graspit_sample>/models/objects/small_cube.xml
-ln -s <path-to-jaco_graspit_sample>/models/objects/small_cube.iv
-```
+Follow the instructions on [this wiki page][SetUpGraspit].
 
 ### Step 4 [optional]. Generate doxygen documentation
 
@@ -111,7 +86,7 @@ When installing the packages, the documentation will install into the SHARE dest
 
 [grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit
 [install_with_catkin]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation 
-[graspit]: https://github.com/JenniferBuehler/graspit
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
 [jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
 [graspit_fork]: https://github.com/JenniferBuehler/graspit
+[SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt 
