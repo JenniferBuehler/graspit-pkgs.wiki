@@ -35,20 +35,17 @@ another library which links to original GraspIt! code already, such as
 the library in my [graspit fork][graspit_fork].
 However, you *may* use the graspit fork instead (and not compile the GraspIt! code
 into *libgrasp_planning_graspit.so*), in which case you need to compile
-with cmake -DBUILD_GRASPIT:BOOL=false.
+with cmake ``-DBUILD_GRASPIT:BOOL=false``, and additionally
+pass the install location of GraspIt! with the cmake agrument ``-DGRASPIT_PATH=<graspit-install-location>``
 
 ```
 cd <grasp_planning_graspit-dir>
 mkdir build
 cd build
-cmake -DGRASPIT_PATH=<graspit-install-location> -DCMAKE_INSTALL_PREFIX=<install-location> ..
+cmake -DCMAKE_INSTALL_PREFIX=<install-location> ..
 make
 make install
 ```
-
-You may skip setting the GRASPIT\_PATH if the graspit library
-was installed in a default location (e.g. /usr/local).
-
 
 ### Step 3. Setting up GraspIt!
 
