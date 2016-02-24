@@ -3,22 +3,20 @@ or if you want to load graspit *world files*, you will need to set up GraspIt!.
 
 **1. Create environment variable**
 
-You will need to create an environment variable called GRASPIT to point to the directory with your robot and object model files
-and the world files. You may find a set of ready-to use models and worlds in the *share* folder of
-your *grasp_planning_graspit* install directory, or alternatively also the [graspit][graspit_fork] repository, if you have it.
-
-For example, to use the *share* folder of your grasp_planning_graspit install:
-
-```
-echo "export GRASPIT=<grasp_planning_graspit-install-location>/share" >> ~/.bashrc    
-source ~/.bashrc
-```
+You will need to create an environment variable called GRASPIT to point to the directory which contains
+your robot/object model files and the world files.
+You may find a set of ready-to use models in the [graspit][graspit_fork] repository, if you have it.
 
 In general, you will need to set *$GRASPIT* to the directory in which you can find the folders *models* and *worlds*,
 which can be any location of your choice.
 
-If you do not have the folders *models* or *worlds*, create the following
-structure:
+```
+echo "export GRASPIT=<your-directory-of-choice>" >> ~/.bashrc    
+source ~/.bashrc
+```
+
+If you chose the directory of [graspit][graspit_fork], you will already have *models* and *worlds* directories.
+If you do not, create the following directory structure:
 
 ```
 cd $GRASPIT
@@ -64,3 +62,4 @@ ln -s <path-to-jaco_graspit_sample>/models/objects/small_cube.iv
 ```
 
 [graspit_fork]: https://github.com/JenniferBuehler/graspit
+[GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
