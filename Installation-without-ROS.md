@@ -70,6 +70,8 @@ make install
 The process may take a while because it compiles the complete GraspIt! source into
 a static library as well (unless you do ``-DBUILD_GRASPIT:BOOL=false`` as per comment above).
 
+Do not forget to add your ``<install-location>/lib`` directory to your LD_LIBRARY_PATH,
+and you may also want to add ``<install-location>/bin`` to your PATH.
 
 ### Step 3. Setting up GraspIt!
 

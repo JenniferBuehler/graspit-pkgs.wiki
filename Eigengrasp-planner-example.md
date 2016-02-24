@@ -14,7 +14,7 @@ For this tutorial you are going to be using the example graspit files for the Ki
 You can find them in the directory [jaco_graspit_sample][jaco_graspit_sample]. 
 
 *Important:* Make sure that you have set the *$GRASPIT* environment variable
-and added softlinks to the jaco graspit files as descibed in the [Installation][Installation].
+and added softlinks to the jaco graspit files as descibed in [the instruction on this wiki page][SetUpGraspit].
 
 ### Run the planner
 
@@ -24,9 +24,9 @@ on how to access the full functionality from C++.
 
 The executable *grasp_planning* will save the results as files to disk. Result files provide a great way to inspect the results after the planning has finished, although the [C++ API][grasp_planning_graspit] itself does not require to save the results on disk.
 
-This tutorial will cover running the planner with, or without ROS.
+This tutorial will cover running the planner (1) with, or (2) without ROS.
 
-**With ROS**
+**(1) With ROS**
 
 There is an example launch file readily available for the Jaco example. You may inspect
 the [graspit_planner_jaco_example.launch][graspit_planner_jaco_example.launch] to see the 
@@ -44,10 +44,11 @@ The energy is a measure of the grasp quality.
 When the planner is finished, you can find the graspit world files and the inventor files in ``<your-results-directory>``.
 
 
-**Without ROS**
+**(2) Without ROS**
 
 The executable *grasp_planning* has been installed with the [grasp_planning_graspit][grasp_planning_graspit] package.
-The following assumes that the *bin* directory of the installation is in your *$PATH*:
+The following assumes that the *bin* directory of the installation is in your $PATH (the *lib* directory of the
+installation has to be in LD_LIBRARY_PATH):
 
 ``grasp_planning --help``
 
@@ -55,7 +56,7 @@ Specify the *world* file to be planned on after the argument *--wld*, and the re
 directory after *--dir*:
 
 ```
-grasp_planning --wld `rospack find jaco_graspit_sample`/worlds/jaco_robot_world.xml \
+grasp_planning --wld <path-to-jaco_graspit_sample>/worlds/jaco_robot_world.xml \
     --dir <your-results-directory>
 ``` 
 
@@ -79,12 +80,10 @@ Or if you are using ROS:
 ``rosrun graspit graspit_simulator``
 
 Open the world file you would like to inspect with *File -> Open*.
-You will learn more about the GraspIt! simulator in [the GraspIt! simulator tutorial][GraspItSimulator].
-For now, you may just use it to view the results.
+You can learn more about the GraspIt! simulator in [the GraspIt! simulator tutorial][GraspItSimulator].
 
 Alternatively, you may open the *.iv* inventor files with any inventor file viewer of your choice.
-If you are using ROS, an example simple inventor viewer was compiled with
-the [installation][Installation] as well:
+If you are using ROS, an example simple inventor viewer is available in the package [inventor_viewer][inventor_viewer]:
 
 ``rosrun inventor_viewer inventor_view <path-to-iv-file>``
 
@@ -113,3 +112,5 @@ This is going to be described in [the GraspIt! ROS services tutorial][ROSTutoria
 [jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
 [graspit_planner_jaco_example.launch]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/grasp_planning_graspit_ros/launch/graspit_planner_jaco_example.launch
 [graspit]: https://github.com/JenniferBuehler/graspit
+[SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt 
+[inventor_viewer]: TODO
