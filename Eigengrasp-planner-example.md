@@ -94,6 +94,7 @@ You may alternatively also use *ROS services* to access the planner and manage
 your robots and objects in a database.
 This is going to be described in [the GraspIt! ROS services tutorial][ROSTutorial].
 
+If you are not using ROS, you may want to look at the [C++ API tutorial][APITutorial].
 
 
 [Home]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Home
