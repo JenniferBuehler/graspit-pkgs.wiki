@@ -1,4 +1,4 @@
-If you want to use the original GraspIt! simulator to inspect results as described in [this tutorial][GraspitSimulatorTutorial],
+If you want to use the original GraspIt! simulator,
 or if you want to load graspit *world files*, you will need to set up GraspIt!.
 
 **1. Create environment variable**
@@ -24,14 +24,19 @@ If you do not, first create the following directory structure:
 ```
 cd $GRASPIT
 mkdir -p models/robots
+mkdir -p models/objects
 mkdir worlds
 ```
 
+You will still need to populate the directories with robot, object and world files,
+which is described in the next step.
 
-**2. Soft-link your robot files (optional)**
+**2. Soft-link your robot files (if required)**
+
+If you already have all the robots you want to use in your $GRASPIT root, you can skip this step.
 
 If you have other world/robot/object files elsewhere which you would like to use with GraspIt!,
-you will have to add them to your *$GRASPIT* root directory.
+you will have to add them to your $GRASPIT root directory.
 The easiest way to do this is to create soft-links to your files.
 
 Your graspit files should be organised in the same directory structure as the models/ and worlds/ directories in the $GRASPIT directory:
@@ -41,12 +46,15 @@ Your graspit files should be organised in the same directory structure as the mo
    - **iv**: contains all inventor geometry folders    
    - YOUR\_ROBOT.xml    
    - **virtual**: contains contacts.vgr      
-- **worlds**: 
+- **models/objects**
+    - ANY\_OBJECT.iv
+    - ANY\_OBJECT.xml
+- **worlds** 
     - YOUR\_ROBOT\_world.xml
 
-To add the *YOUR\_ROBOT* files to $GRASPIT, you can create soft links to your
-entire robot directory *models/robots/YOUR\_ROBOT* in the folder *$GRASPIT/models/robots*
-(same for your objects which belong into *$GRASPIT/models/objects*):
+To add all files and directories in *YOUR\_ROBOT* to $GRASPIT, you can create soft links to your
+entire robot directory models/robots/YOUR\_ROBOT in the folder $GRASPIT/models/robots
+(same for your objects which belong into $GRASPIT/models/objects):
 
 ```
 cd $GRASPIT/models/robots
@@ -66,6 +74,11 @@ cd $GRASPIT/models/objects/
 ln -s <path-to-jaco_graspit_sample>/models/objects/small_cube.xml
 ln -s <path-to-jaco_graspit_sample>/models/objects/small_cube.iv
 ```
+
+**3. Test your set-up**
+
+You may now want to try the original GraspIt! simulator. Check out [this tutorial][GraspitSimulatorTutorial].
+
 
 [graspit_fork]: https://github.com/JenniferBuehler/graspit
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
