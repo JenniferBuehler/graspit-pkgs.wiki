@@ -4,7 +4,9 @@ Several ROS services are provided to access the code in the C++ API. They all ru
 
 ### Tutorial
 
-On [this wiki page](https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-API-ROS-Wrapper) you can find a tutorial on how to use the ROS service. It includes instructions on how to set up a GraspIt! database and run the planner on models in it, using the [example Jaco hand](https://github.com/JenniferBuehler/graspit-pkgs/wiki/Kinvoa-Jaco-arm-example). 
+On [this wiki page][grasp_planning_graspit_ros_tutorial] you can find a tutorial on how to use the ROS service.
+It includes instructions on how to set up a GraspIt! database and run the planner on models in it,
+using the example Jaco hand.
 
 ### About the provided ROS services
 
@@ -30,3 +32,6 @@ About the results of a grasp planning request:
 ### Notes
 
 * The provided services and clients are only examples and are meant to help you get started.
+
+
+[grasp_planning_graspit_ros_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-API-ROS-Wrapper

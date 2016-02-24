@@ -92,8 +92,9 @@ ln -s <path to graspit-pkgs>
 ``` 
 
 *Important to know:* The library *libgrasp_planning_graspit.so* which is build here
-will conflict with the library built in [my graspit fork][graspit_fork]. So you 
-may not link both of these libraries into the same target.
+will conflict with the library built in [my graspit fork][graspit_fork], or the library
+built by the [original graspit code][graspit]. So if you
+have a copy of this fork, you may not link both of these libraries into the same target.
 The reason for this is that the GraspIt! code is
 actually compiled statically into *libgrasp_planning_graspit*. There is a way around
 this, which is described in the instructions for 
@@ -133,7 +134,7 @@ the documentation will be generated in the directories:
 When installing the packages with *catkin_make install*,
 the documentation will install into the CATKIN_PACKAGE_SHARE_DESTINATION/doc destination.
 
-
+[graspit]: https://github.com/graspit-simulator/graspit
 [graspit_fork]: https://github.com/JenniferBuehler/graspit
 [ros_control]: http://wiki.ros.org/ros_control
 [gazebo_ros_control]: http://wiki.ros.org/gazebo_ros_control
