@@ -52,7 +52,7 @@ Your graspit files should be organised in the same directory structure as the mo
 - **worlds** 
     - YOUR\_ROBOT\_world.xml
 
-To add all files and directories in *YOUR\_ROBOT* to $GRASPIT, you can create soft links to your
+To add *all* files and directories in YOUR\_ROBOT to $GRASPIT, you can create soft links to your
 entire robot directory models/robots/YOUR\_ROBOT in the folder $GRASPIT/models/robots
 (same for your objects which belong into $GRASPIT/models/objects):
 
@@ -62,7 +62,11 @@ ln -s <path-to: models/robots/YOUR\_ROBOT>
 cd $GRASPIT/models/objects
 ln -s <path-to: models/objects/YOUR\_OBJECT.xml>
 ln -s <path-to: models/objects/YOUR\_OBJECT.iv>
+cd $GRASPIT/worlds
+ln -s <path-to: worlds/YOUR\_ROBOT\_world.xml>
 ```
+
+*Jaco example*
 
 For example, for the Jaco hand provided in [jaco_graspit_sample][jaco_graspit_sample] (if you
 did not already choose this as $GRASPIT root), this would be:
@@ -73,7 +77,26 @@ ln -s <path-to-jaco_graspit_sample>/models/robots/jaco_robot/
 cd $GRASPIT/models/objects/
 ln -s <path-to-jaco_graspit_sample>/models/objects/small_cube.xml
 ln -s <path-to-jaco_graspit_sample>/models/objects/small_cube.iv
+cd $GRASPIT/worlds
+ln -s <path-to-jaco_graspit_sample>/worlds/jaco_robot_world.xml
 ```
+
+Or if you are using ROS, you may use *rospack find* and can then
+just copy&paste the commands below:
+
+```
+cd $GRASPIT/models/robots/
+ln -s `rospack find jaco_graspit_sample`/models/robots/jaco_robot/
+cd $GRASPIT/models/objects/
+ln -s `rospack find jaco_graspit_sample`/models/objects/small_cube.xml
+ln -s `rospack find jaco_graspit_sample`/models/objects/small_cube.iv
+cd $GRASPIT/worlds
+ln -s `rospack find jaco_graspit_sample`/worlds/jaco_robot_world.xml
+```
+
+
+
+
 
 **3. Test your set-up**
 

@@ -4,9 +4,9 @@
     * [Installation without ROS][install_only_cmake]
 * [Getting started][GettingStarted]
 * GraspIt tutorials:
+    * [Simulator][GraspItSimulator]
     * [Eigengrasp planner][EGPlannerTutorial]
     * [ROS services][ROSTutorial]
-    * [Simulator][GraspItSimulator]
     * [C++ API][APITutorial]
     * [urdf2graspit][Urdf2graspitTut]
 * Packages:
