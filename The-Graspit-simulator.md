@@ -29,12 +29,13 @@ When using ROS, you may run the original simulator with
 
 Or if not using ROS, directly execute your simulator executable.
 
-To open tehe world, go to ``File -> Open`` (or click on the folder symbol) 
+To open the world, go to ``File -> Open`` (or click on the folder symbol) 
 and open the world file.
 
 For example, to load the world with the Jaco example set-up,
 open the [jaco_graspit_sample][jaco_graspit_sample]/worlds/jaco_robot_world.xml world file.
 
+[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoSimulator.png|Jaco-in-simulator]]
 
 ### Planning with GraspIt
 
