@@ -92,6 +92,5 @@ When installing the packages, the documentation will install into the SHARE dest
 [grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit
 [install_with_catkin]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation 
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
-[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
 [graspit_fork]: https://github.com/JenniferBuehler/graspit
 [SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt 

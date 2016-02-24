@@ -3,9 +3,11 @@ or if you want to load graspit *world files*, you will need to set up GraspIt!.
 
 **1. Create environment variable**
 
-You will need to create an environment variable called GRASPIT to point to the directory which contains
+You will need to create an environment variable called *GRASPIT* to point to the directory which contains
 your robot/object model files and the world files.
 You may find a set of ready-to use models in the [graspit][graspit_fork] repository, if you have it.
+The package [jaco_graspit_sample][jaco_graspit_sample] also has example files for the Jaco robot, so you may
+choose this directory for *$GRASPIT*.
 
 In general, you will need to set *$GRASPIT* to the directory in which you can find the folders *models* and *worlds*,
 which can be any location of your choice.
@@ -15,8 +17,9 @@ echo "export GRASPIT=<your-directory-of-choice>" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-If you chose the directory of [graspit][graspit_fork], you will already have *models* and *worlds* directories.
-If you do not, create the following directory structure:
+If you chose the directory [graspit][graspit_fork] or [jaco_graspit_sample],
+you will already have *models* and *worlds* directories.
+If you do not, first create the following directory structure:
 
 ```
 cd $GRASPIT
@@ -24,23 +27,26 @@ mkdir -p models/robots
 mkdir worlds
 ```
 
-**2. Soft-link your robot files**
 
-You will also need to add a soft link to your robots graspit files in the $GRASPIT directory.
-Your robots graspit files should be organised in the same directory structure as the models/ and worlds/ directories in the $GRASPIT directory:
+**2. Soft-link your robot files (optional)**
 
-- models/robots/YOUR\_ROBOT
-   - eigen: contains eigen.xml    
-   - iv: contains all inventor geometry folders    
+If you have other world/robot/object files elsewhere which you would like to use with GraspIt!,
+you will have to add them to your *$GRASPIT* root directory.
+The easiest way to do this is to create soft-links to your files.
+
+Your graspit files should be organised in the same directory structure as the models/ and worlds/ directories in the $GRASPIT directory:
+
+- **models/robots/YOUR\_ROBOT**
+   - **eigen**: contains eigen.xml    
+   - **iv**: contains all inventor geometry folders    
    - YOUR\_ROBOT.xml    
-   - virtual: contains contacts.vgr      
-- worlds: 
+   - **virtual**: contains contacts.vgr      
+- **worlds**: 
     - YOUR\_ROBOT\_world.xml
 
-All your GraspIt robot, model and world files must be located in the *models* and *world*
-directories in the *$GRASPIT* directory. It is enough if you create soft links to your
-robot directory models/robots/YOUR\_ROBOT in the folder *$GRASPIT/models/robots*
-(same for your objects which belong into *$GRASPIT/models/objects*).
+To add the *YOUR\_ROBOT* files to $GRASPIT, you can create soft links to your
+entire robot directory *models/robots/YOUR\_ROBOT* in the folder *$GRASPIT/models/robots*
+(same for your objects which belong into *$GRASPIT/models/objects*):
 
 ```
 cd $GRASPIT/models/robots
@@ -50,8 +56,8 @@ ln -s <path-to: models/objects/YOUR\_OBJECT.xml>
 ln -s <path-to: models/objects/YOUR\_OBJECT.iv>
 ```
 
-For example, if you want to use the example Jaco hand provided with this repository, you can use the
-example files in the directory [jaco_graspit_sample][jaco_graspit_sample]:
+For example, for the Jaco hand provided in [jaco_graspit_sample][jaco_graspit_sample] (if you
+did not already choose this as $GRASPIT root), this would be:
 
 ```
 cd $GRASPIT/models/robots/
@@ -63,3 +69,4 @@ ln -s <path-to-jaco_graspit_sample>/models/objects/small_cube.iv
 
 [graspit_fork]: https://github.com/JenniferBuehler/graspit
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
+[jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
