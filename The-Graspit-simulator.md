@@ -50,10 +50,13 @@ Here is how you use the GraspIt EigenGrasp planner:
     you need to load them first, otherwise the planning results are not going to be very good.
 * Make sure to select "Hand contacts" as *Energy formulation*. At the moment, this is the only
     one which works reliably, though GraspIt! is currently being improved, so this may change.
-    Change any other options, or leave them on default (recommended).
+    Change any other options, or leave them on default (recommended).   
+    [[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoSimulatorPlanningInit.png|Jaco-in-simulator]]
 * Click on ``Init`` to initialize the algorihm (recommended setting: Axis-angle).
     Then, click on the ``>`` symbol to start planning and watch the hand try different positions.
 * Each time you run the planning, you may get different results.
+    
+[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoSimulatorPlanningDone.png|Jaco-in-simulator]]
 
 For more information on how to plan with GraspIt,
 please refer to the [official GraspIt! documentation][graspit_doc].
