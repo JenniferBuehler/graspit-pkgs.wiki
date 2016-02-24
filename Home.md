@@ -19,7 +19,7 @@ the [grasp_planning_graspit][grasp_planning_graspit] package.
 The only exception is that the executable, *graspit_simulator*, is installed under the name *graspit_simulator_standalone*.
 With this configuration, this package will not clash with another installation of GraspIt!.
 As soon as the original GraspIt! code is available as ROS/ubuntu package, this will become a dependency, and
-the graspit code will not be pre-compiled into the library of [grasp_planning_graspit][grasp_planning_graspit].
+the graspit code will not be pre-compiled into the library of [grasp_planning_graspit][grasp_planning_graspit] any more.
 
 
 [GraspIt]: http://www.cs.columbia.edu/~cmatei/graspit/
