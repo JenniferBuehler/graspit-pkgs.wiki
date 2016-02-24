@@ -38,9 +38,9 @@ The following catkin packages are required:
 - [roslint](http://wiki.ros.org/roslint) (only while the packages are still in beta)
 - This repository itself: [graspit-pkgs](https://github.com/JenniferBuehler/graspit-pkgs)
 
-And if you would like to use the examples with the Jaco arm, you will also need:
+If you would like to use the examples with the Jaco arm for the [urdf2graspit tutorial][urdf2graspit_tutorial], you will also need this repository:
 
-- **TODO** The jaco package jaco_description which is needed for urdf2graspit tutorial
+- [jaco-arm-pkgs][jaco-arm-pkgs]
 
 **Install mandatory dependencies**
 
@@ -58,44 +58,46 @@ sudo apt-get install \
 
 **Install Jaco arm dependencies [optional]**
 
-**TODO**
+Add the following repsoitory to your catkin workspace:
+
+```
+cd <your-catkin-ws>/src
+git clone https://github.com/JenniferBuehler/jaco-arm-pkgs 
+```
+
+*Hint*: Alternatively to cloning the repositry directly into the catkin source folder, you
+may also clone the repositories elsewhere and then create a softlink to the main folders
+in your catkin source directory:    
+```
+cd <your-catkin-ws>/src
+ln -s <path to jaco-arm-pkgs>`` 
+```
+
 
 **Install graspit-pkgs**
 
-Add the following git repositories to your catkin workspace:
+Add the following git repository to your catkin workspace:
 
 ```
 cd <your-catkin-ws>/src
 git clone https://github.com/JenniferBuehler/graspit-pkgs.git
 ```
 
-*Hint*: Alternatively to cloning the repositries directly into the catkin source folder, you
+*Hint*: Alternatively to cloning the repositry directly into the catkin source folder, you
 may also clone the repositories elsewhere and then create a softlink to the main folders
 in your catkin source directory:    
-``ln -s <path to graspit-pkgs>`` 
-
+```
+cd <your-catkin-ws>/src
+ln -s <path to graspit-pkgs>
+``` 
 
 *Important to know:* The library *libgrasp_planning_graspit.so* which is build here
-will clash with the library built in [my graspit fork][graspit_fork]. So you 
-may not link both of these libraries into some target.
+will conflict with the library built in [my graspit fork][graspit_fork]. So you 
+may not link both of these libraries into the same target.
 The reason for this is that the GraspIt! code is
 actually compiled statically into *libgrasp_planning_graspit*. There is a way around
 this, which is described in the instructions for 
 [building grasp_planning_graspit with cmake][install_only_cmake].
-
-
-**Check GTest building**
-
-You may not want to build the gtests. To remove building the
-tests, set the follwing line in ``<graspit-dir>/CMakeLists.txt``:
-
-```cmake
-set (BUILD_TESTS false)
-```
-
-If you would like to build the test, you may need to compile the gtest libraries
-if you get a cmake error.
-See the bottom of the page for instructions on how to do this.
 
 
 **Compile**
@@ -107,11 +109,10 @@ cd ..
 catkin_make
 ```
 
-
 ### Step 3. Setting up GraspIt!
 
-If you want to use the original GraspIt! simulator to inspect results as described in [this tutorial][GraspitSimulatorTutorial],
-or if you want to load graspit *world files*, you will need to set up GraspIt! first.
+If you want to use the original GraspIt! simulator as described in [this tutorial][GraspitSimulatorTutorial],
+or if you want to load graspit *world* files, you will need to set up GraspIt! first.
 
 Follow the instructions on [this wiki page][SetUpGraspit].
 
@@ -130,23 +131,7 @@ the documentation will be generated in the directories:
 ``<your-catkin-ws>/build/graspit-pkgs/<package-name>/docs/html/``
 
 When installing the packages with *catkin_make install*,
-the documentation will install into the CATKIN_PACKAGE_SHARE_DESTINATION destination.
-
-
-
-### Appendix: Compiling gtest library
-
-```
-sudo apt-get install libgtest-dev
-cd /usr/src/gtest
-sudo cmake CMakeLists.txt
-sudo make
-```
-
-Then, you will still need to copy or symlink libgtest.a
-and libgtest_main.a to your /usr/lib folder
-
-``sudo cp *.a /usr/lib``
+the documentation will install into the CATKIN_PACKAGE_SHARE_DESTINATION/doc destination.
 
 
 [graspit_fork]: https://github.com/JenniferBuehler/graspit
@@ -159,4 +144,6 @@ and libgtest_main.a to your /usr/lib folder
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
 [jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
 [kinova_ros]: https://github.com/Kinovarobotics/kinova-ros
-[SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt 
+[SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt
+[urdf2graspit_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Conversion-with-urdf2graspit
+[jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs

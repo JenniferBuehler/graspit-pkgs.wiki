@@ -217,7 +217,11 @@ make install
 
 *Note*: If you have installed the [graspit fork][graspit] separately and have used it to
 compile grasp_planning_graspit package, use the following cmake command instead:
-``cmake -DGRASP_PLANNING_GRASPIT_PATH=<graspit-install-location> -DGRASPIT_PATH=<grasp_planning_graspit-install-location> ..``
+
+```
+cmake -DGRASP_PLANNING_GRASPIT_PATH=<graspit-install-location> \
+      -DGRASPIT_PATH=<grasp_planning_graspit-install-location> ..
+```
 
 #### Step 6: Planner execution
 

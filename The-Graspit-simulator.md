@@ -25,7 +25,7 @@ It is planned to provide other example hands.
 
 When using ROS, you may run the original simulator with
 
-``rosrun graspit graspit_simulator_standalone``
+``rosrun grasp_planning_graspit graspit_simulator_standalone``
 
 Or if not using ROS, directly execute your simulator executable.
 
