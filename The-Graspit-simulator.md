@@ -54,6 +54,7 @@ Here is how you use the GraspIt EigenGrasp planner:
     [[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoSimulatorPlanningInit.png|Jaco-in-simulator]]
 * Click on ``Init`` to initialize the algorihm (recommended setting: Axis-angle).
     Then, click on the ``>`` symbol to start planning and watch the hand try different positions.
+* When the planner is done, you can flick through the best grasps found with the arrows under "Show results": ``< Best >``.
 * Each time you run the planning, you may get different results.
     
 [[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoSimulatorPlanningDone.png|Jaco-in-simulator]]
@@ -63,8 +64,9 @@ please refer to the [official GraspIt! documentation][graspit_doc].
 
 ### Where to next?
 
-Now you should be familiar with the GraspIt! Eigengrasp planner and are ready to try out the C++ 
-interface to control the planner yourself. [This tutorial][APITutorial] will guide you through a simple example.
+Now you should be familiar with the GraspIt! Eigengrasp planner and are ready to try out 
+the headless (no-GUI) variant to run the planner.
+[This tutorial][EigengraspPlannerTutorial] will guide you through an example.
 
 [graspit_doc]: http://www.cs.columbia.edu/~cmatei/graspit/
 [graspit_README]: https://github.com/JenniferBuehler/graspit/blob/master/README.markdown
@@ -74,3 +76,4 @@ interface to control the planner yourself. [This tutorial][APITutorial] will gui
 [APITutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API-Tutorial
 [graspit_fork]: https://github.com/JenniferBuehler/graspit
 [SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt 
+[EigengraspPlannerTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Eigengrasp-planner-example

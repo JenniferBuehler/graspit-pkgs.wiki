@@ -159,9 +159,8 @@ or open the graspit simulator which you can use to open the world file:
 
 ### Where to next?
 
-You may also use the original GraspIt! simulator executable *graspit_simulator*
-for planning. See [this tutorial][GraspItSimulator] for more details.
-
+Now you should be familiar with the GraspIt! Eigengrasp planner and are ready to try out the C++ 
+interface to control the planner yourself. [This tutorial][APITutorial] will guide you through a simple example.
 
 [Home]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Home
 [Installation]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation
