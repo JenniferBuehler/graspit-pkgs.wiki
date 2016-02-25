@@ -14,7 +14,6 @@ The installation as follows was tested on Ubuntu 14.04 with ROS Indigo and Jade.
 
 Following system libraries are required if you would like to use the specified packages.
 
-For all graspit packages: grasp_planning_graspit, grasp_planning_graspit_ros, grasp_planning_graspit_msgs
 - SoQt4 (ubuntu package *libsoqt4-dev*)
 - Coin (ubuntu package *libcoin80-dev*)
 - Qt4 (ubuntu package *libqt4-dev*)
@@ -23,7 +22,15 @@ For all graspit packages: grasp_planning_graspit, grasp_planning_graspit_ros, gr
 
 For example, if you are on Ubuntu/Debian, install them with:
 
-``sudo apt-get install libsoqt4-dev libcoin80-dev libqt4-dev libblas-dev liblapack-dev libqhull-dev``
+```
+sudo apt-get install \
+    libsoqt4-dev \
+    libcoin80-dev \
+    libqt4-dev \
+    libblas-dev \
+    liblapack-dev \
+    libqhull-dev
+```
 
 ### Step 2. Install required catkin packages
 
@@ -42,6 +49,13 @@ If you would like to use the examples with the Jaco arm for the [urdf2graspit tu
 
 - [jaco-arm-pkgs][jaco-arm-pkgs]
 
+Further, if you would like to use the [simple inventor viewer][inventor_viewer] to view your
+results, you also need the following repository:
+
+- [tools-pkgs][tools-pkgs] 
+
+Please follow instructions in the [wiki of jaco-arm-pkgs][jaco-arm-pkgs-wiki] and [tools-pkgs][tools-pkgs-wiki] for installation instructions.
+
 **Install mandatory dependencies**
 
 On Ubuntu/debian, you may install the ROS packages using the package manager
@@ -55,24 +69,6 @@ sudo apt-get install \
     ros-<distro>-object-recognition-msgs \
     ros-<distro>-roslint
 ```
-
-**Install Jaco arm dependencies [optional]**
-
-Add the following repsoitory to your catkin workspace:
-
-```
-cd <your-catkin-ws>/src
-git clone https://github.com/JenniferBuehler/jaco-arm-pkgs 
-```
-
-*Hint*: Alternatively to cloning the repositry directly into the catkin source folder, you
-may also clone the repositories elsewhere and then create a softlink to the main folders
-in your catkin source directory:    
-```
-cd <your-catkin-ws>/src
-ln -s <path to jaco-arm-pkgs>`` 
-```
-
 
 **Install graspit-pkgs**
 
@@ -148,3 +144,7 @@ the documentation will install into the CATKIN_PACKAGE_SHARE_DESTINATION/doc des
 [SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt
 [urdf2graspit_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Conversion-with-urdf2graspit
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
+[jaco-arm-pkgs-wiki]: https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/
+[inventor_viewer]: https://github.com/JenniferBuehler/tools-pkgs/tree/master/inventor_viewer
+[tools-pkgs]: https://github.com/JenniferBuehler/tools-pkgs
+[tools-pkgs-wiki]: https://github.com/JenniferBuehler/tools-pkgs/wiki/
