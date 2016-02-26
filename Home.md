@@ -2,11 +2,6 @@ Welcome to the graspit-pkgs wiki!
 
 The packages provided in this repository offer a C++ API and ROS services for [GraspIt!][GraspIt]
 
-#### Notes
-
-- The packages were developed testing on the Jaco hand only so far, so if you have any problems with other hands, please report the issue. Thanks!
-- The *ivcon* package is heavily based on 3rd party software, including a few bug fixes or other changes, ported to the catkin/cmake build environment.
-
 #### Acknowledgement
 
 The packages use the original [GraspIt!][GraspIt] source which is available in [the graspit repository][graspit].
@@ -21,6 +16,12 @@ The only exception is that the executable, *graspit_simulator*, is installed und
 With this configuration, this package will not clash with another installation of GraspIt!.
 As soon as the original GraspIt! code is available as ROS/ubuntu package, this will become a dependency, and
 the graspit code will not be pre-compiled into the library of [grasp_planning_graspit][grasp_planning_graspit] any more.
+
+
+#### Notes
+
+- The packages were developed testing on the Jaco hand only so far, so if you have any problems with other hands, please report the issue. Thanks!
+- The *ivcon* package is heavily based on 3rd party software, including a few bug fixes or other changes, ported to the catkin/cmake build environment.
 
 
 [GraspIt]: http://www.cs.columbia.edu/~cmatei/graspit/
