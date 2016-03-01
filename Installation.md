@@ -52,9 +52,9 @@ If you would like to use the examples with the Jaco arm for the [urdf2graspit tu
 Further, if you would like to use the [simple inventor viewer][inventor_viewer] to view your
 results, you also need the following repository:
 
-- [tools-pkgs][tools-pkgs] 
+- [inventor_viewer][inventor_viewer] 
 
-Please follow instructions in the [wiki of jaco-arm-pkgs][jaco-arm-pkgs-wiki] and [tools-pkgs][tools-pkgs-wiki] for installation instructions.
+Please follow instructions in the [wiki of jaco-arm-pkgs][jaco-arm-pkgs-wiki] and [inventor_viewer][inventor_viewer_wiki] for installation instructions.
 
 **Install mandatory dependencies**
 
@@ -145,6 +145,5 @@ the documentation will install into the CATKIN_PACKAGE_SHARE_DESTINATION/doc des
 [urdf2graspit_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Conversion-with-urdf2graspit
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
 [jaco-arm-pkgs-wiki]: https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/
-[inventor_viewer]: https://github.com/JenniferBuehler/tools-pkgs/tree/master/inventor_viewer
-[tools-pkgs]: https://github.com/JenniferBuehler/tools-pkgs
-[tools-pkgs-wiki]: https://github.com/JenniferBuehler/tools-pkgs/wiki/
+[inventor_viewer]: https://github.com/JenniferBuehler/inventor_viewer 
+[inventor_viewer_wiki]: https://github.com/JenniferBuehler/inventor_viewer/wiki 
