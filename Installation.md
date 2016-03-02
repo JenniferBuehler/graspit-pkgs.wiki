@@ -96,6 +96,13 @@ actually compiled statically into *libgrasp_planning_graspit*. There is a way ar
 this, which is described in the instructions for 
 [building grasp_planning_graspit with cmake][install_only_cmake].
 
+*Notes about ivcon package dependencies:* The package *ivcon* is required
+for the urdf2graspit package. By default, the sources are pulled from
+the [ivcon repository][ivcon], a static library is compiled, and included in
+the urdf2graspit sources. If you have a copy of [ivcon][ivcon] in your catkin
+workspace, you may optionally choose to use your existing ivcon package
+instead of pulling it from the git repository. To do this, set the cmake
+variable **BUILD_IVCON** to false in the [urdf2graspit CMakeLists.txt][urdf2graspit_CMakeLists.txt].yy
 
 **Compile**
  
@@ -147,3 +154,5 @@ the documentation will install into the CATKIN_PACKAGE_SHARE_DESTINATION/doc des
 [jaco-arm-pkgs-wiki]: https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/
 [inventor_viewer]: https://github.com/JenniferBuehler/inventor_viewer 
 [inventor_viewer_wiki]: https://github.com/JenniferBuehler/inventor_viewer/wiki 
+[ivcon]: https://github.com/JenniferBuehler/ivcon
+[urdf2graspit CMakeLists.txt]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/urdf2graspit/CMakeLists.txt
