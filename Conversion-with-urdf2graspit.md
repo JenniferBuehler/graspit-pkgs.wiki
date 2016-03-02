@@ -150,6 +150,8 @@ Or if you have compiled the simulator with the [grasp_planning_graspit][grasp_pl
 
 [[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspitSimulator.png|Jaco]]
 
+The contact points are displayed as red lines.
+
 You can now perform grasp planning for your hand using the simulator.
 Please refer to the [simulator tutorial][simulator_tutorial] for this.
 
