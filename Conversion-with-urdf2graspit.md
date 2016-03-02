@@ -32,7 +32,7 @@ For the Jaco example, there is also an example launch file to run the conversion
 
 You may inspect this launch file and adapt it for your robot.
 
-[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/JacoUrdf2graspit.png|Jaco]]
+[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspit.png|Jaco]]
 
 *Note:* The mesh of the Jaco does not perfectly fit at the base of the fingers.
 This is because adaptations had to be made to the model in order to more
@@ -52,7 +52,7 @@ symbol again to enable the scene rotation mode.
 You may also want to click on the eye symbol (right-hand pane) first,
 to switch into object-centered camera mode.
 
-[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/JacoUrdf2graspitMarkers.png|Jaco]]
+[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspitMarkers.png|Jaco]]
  
 Make sure you select good contact points on the fingers.
 You do not necessarily need many, usually around 3-6 contacts
@@ -83,7 +83,7 @@ The folder DESTINATION\_FOLDER will contain the following files and folders:
 For example, on the Jaco robot the directory structure (print it with the ``tree`` command) looks
 as follows:
 
-[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/JacoUrdf2graspitResultFiles.png|Jaco]]
+[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspitResultFiles.png|Jaco]]
 
 Before you can load your robot into the GraspIt! simulator GUI for inspection, you will also need to link the YOUR\_ROBOT folder in the $GRASPIT/models/robots folder:
 
@@ -121,7 +121,7 @@ Or if you have compiled the simulator with the [grasp_planning_graspit][grasp_pl
 
 ``rosrun grasp_planning_graspit graspit_simulator_standalone``
 
-[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/JacoUrdf2graspitSimulator.png|Jaco]]
+[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspitSimulator.png|Jaco]]
 
 You can now perform grasp planning for your hand using the simulator.
 Please refer to the [simulator tutorial][simulator_tutorial] for this.
