@@ -113,6 +113,33 @@ The default world file which is created by urdf2graspit has a section which is c
 which loads a cube object along with the robot. If you want to load an object, you may
 uncomment it in the world XML file and replace the filename with the object you with to load.
 
+```xml
+<?xml version="1.0"?>
+<world>
+    <!--
+    <graspableBody>
+        <filename>models/objects/cube.xml</filename>
+        <transform>
+        <fullTransform>(+1 0 0 0)[+100 +0 +0]</fullTransform>
+        </transform>
+    </graspableBody>
+    -->
+    <robot>
+        <filename>models/robots/jaco_robot/jaco_robot.xml</filename>
+        <dofValues>0.0045 0.0045 0.0045 </dofValues>
+        <transform>
+            <fullTransform>(+1 0 0 0)[0 0 0]</fullTransform>
+        </transform>
+    </robot>
+    <camera>
+        <position>+0 +0 +500</position>
+        <orientation>0 0 0 1</orientation>
+        <focalDistance>+500</focalDistance>
+    </camera>
+</world>
+```
+
+
 To inspect the hand, you can open your **world** file (YOUR\_ROBOT\_world.xml) from the GraspIt simulator. You can start the simulator with
 
 ``rosrun graspit graspit_simulator``
