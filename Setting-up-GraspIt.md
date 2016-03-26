@@ -93,7 +93,7 @@ ln -s `rospack find jaco_graspit_sample`/models/objects/small_cube.iv
 cd $GRASPIT/worlds
 ln -s `rospack find jaco_graspit_sample`/worlds/jaco_robot_world.xml
 ```
-
+**Note:** Additionally to linking *small_cube.xml/.iv*, you may also want to link *flat_surface.xml/.iv* which you may need to simulate a flat table top to put the object on when grasp planning.
 
 
 
