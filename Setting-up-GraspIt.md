@@ -49,6 +49,9 @@ Your graspit files should be organised in the same directory structure as the mo
 - **models/objects**
     - ANY\_OBJECT.iv
     - ANY\_OBJECT.xml
+- **models/obstacles**
+    - ANY\_OBSTACLE.iv
+    - ANY\_OBSTACLE.xml
 - **worlds** 
     - YOUR\_ROBOT\_world.xml
 
@@ -93,7 +96,7 @@ ln -s `rospack find jaco_graspit_sample`/models/objects/small_cube.iv
 cd $GRASPIT/worlds
 ln -s `rospack find jaco_graspit_sample`/worlds/jaco_robot_world.xml
 ```
-**Note:** Additionally to linking *small_cube.xml/.iv*, you may also want to link *flat_surface.xml/.iv* which you may need to simulate a flat table top to put the object on when grasp planning.
+**Note:** Additionally to linking *small_cube.xml/.iv*, you may also want to link *obstacles/table.xml/.iv* into the *obstacles* directory. You may need the table to put the object on when grasp planning. This is a copy of the file in the original GraspIt! code, so only soft-link this one if you are not using the original GraspIt! source tree as root.
 
 
 
