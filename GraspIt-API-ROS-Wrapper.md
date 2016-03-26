@@ -116,6 +116,12 @@ Also load the object, which should have the ID 2:
 Again, the last parameter specifies whether to load a robot (true) or an object (false).
 -->
 
+At any time, you may save the currently loaded GraspIt! world with the following command:
+
+``rosrun grasp_planning_graspit_ros save_world_client <destination-path-to-file>.iv true``
+
+The last argument determines whether to save as Inventor or GraspIt! file. You can inspect this file just like the results (see description below).
+
 **Step 5**
 
 Now you can run the EigenGrasp planner on the loaded world.
