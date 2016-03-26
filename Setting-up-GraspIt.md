@@ -97,7 +97,11 @@ cd $GRASPIT/worlds
 ln -s `rospack find jaco_graspit_sample`/worlds/jaco_robot_world.xml
 ```
 **Note:** Additionally to linking *small_cube*, you may also want to link *obstacles/table.iv* and *obstacles/table.xml* into the *obstacles* directory. You may need the table to put the object on when grasp planning. This is a copy of the file in the original GraspIt! code, so only soft-link this one if you are not using the original GraspIt! source tree as root.
-
+For example, link the whole obstacles directory:
+```
+cd $GRASPIT/models
+ln -s `rospack find jaco_graspit_sample`/models/obstacles/
+```
 
 
 
