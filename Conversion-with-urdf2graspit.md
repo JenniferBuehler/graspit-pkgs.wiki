@@ -20,6 +20,9 @@ roscd jaco_description
 rosrun xacro xacro --inorder urdf/jaco_robot.urdf.xacro > urdf/jaco_robot.urdf
 ```
 
+You may also be interested in the package [urdf2inventor][urdf2inventor_wiki] which provides a viewer which can help
+you find the right link names on your robot URDF.
+
 ### Step 1: Start the converter
  
 Run the conversion of your URDF file as follows:
@@ -166,3 +169,5 @@ So the grasp planning results may not be optimal. See also notes about the conta
 [urdf2graspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/urdf2graspit
 [grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit
 [simulator_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
+[urdf2inventor_wiki]: https://github.com/JenniferBuehler/convenience-pkgs/wiki/urdf2inventor
+[urdf2inventor]: https://github.com/JenniferBuehler/convenience-pkgs/tree/master/urdf2inventor 

@@ -18,6 +18,9 @@ There is also a ROS node which does the whole job, given a URDF file and the nam
 
 Refer to [this tutorial](https://github.com/JenniferBuehler/graspit-pkgs/wiki/Conversion-with-urdf2graspit) for instructions on how to do the conversion from urdf to graspit format.
 
+You may also be interested in the package [urdf2inventor][urdf2inventor_wiki] which provides a viewer which can help
+you find the right link names on your robot URDF.
+
 # EigenGrasp notes
 
 GraspIt! uses "Eigen Grasps" to plan for grasps. Find more about eigengrasps in the [graspit manual](http://www.cs.columbia.edu/~cmatei/graspit/html-manual/graspit-manual_11.html).
@@ -93,3 +96,7 @@ In the *VGR* file which contains the contact points of a robot hand,  each point
 # Outstanding issues
 
 The code is in **beta/experimental** state so there are still improvements that can be made. Please refer to the issue trackers in this repository to see what is going to be worked on.
+
+
+[urdf2inventor_wiki]: https://github.com/JenniferBuehler/convenience-pkgs/wiki/urdf2inventor
+[urdf2inventor]: https://github.com/JenniferBuehler/convenience-pkgs/tree/master/urdf2inventor 
