@@ -42,6 +42,7 @@ The following catkin packages are required:
 - [household_objects_database](http://wiki.ros.org/household_objects_database), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database)
 - [household_objects_database_msgs](http://wiki.ros.org/household_objects_database_msgs), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database_msgs)
 - [object_recognition_msgs](http://wiki.ros.org/object_recognition_msgs)
+- [urdf2inventor][urdf2inventor_wiki]
 - [roslint](http://wiki.ros.org/roslint) (only while the packages are still in beta)
 - This repository itself: [graspit-pkgs](https://github.com/JenniferBuehler/graspit-pkgs)
 
@@ -156,3 +157,5 @@ the documentation will install into the CATKIN_PACKAGE_SHARE_DESTINATION/doc des
 [inventor_viewer_wiki]: https://github.com/JenniferBuehler/inventor_viewer/wiki 
 [ivcon]: https://github.com/JenniferBuehler/ivcon
 [urdf2graspit CMakeLists.txt]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/urdf2graspit/CMakeLists.txt
+[urdf2inventor]: https://github.com/JenniferBuehler/convenience-pkgs/tree/master/urdf2inventor
+[urdf2inventor_wiki]: https://github.com/JenniferBuehler/convenience-pkgs/wiki/urdf2inventor
