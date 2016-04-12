@@ -27,25 +27,57 @@ you find the right link names on your robot URDF.
  
 Run the conversion of your URDF file as follows:
 
-``rosrun urdf2graspit urdf2graspit_node `rospack find <YOUR_ROBOT>_description`/urdf/<YOUR_ROBOT>.urdf <DESTINATION_FOLDER> <WRIST_LINK_NAME> <FINGER_JOINT_NAME1> <FINGER_JOINT_NAME2> ... ``
+```
+rosrun urdf2graspit urdf2graspit_node \\
+    `rospack find <YOUR_ROBOT>_description`/urdf/<YOUR_ROBOT>.urdf \
+    <DESTINATION_FOLDER> <WRIST_LINK_NAME> <FINGER_JOINT_NAME1> <FINGER_JOINT_NAME2> ...
+```
 
-For the Jaco example, there is also an example launch file to run the conversion on the Jaco robot:
+The finger joint names have to be the root joints of the movable gippers, and the wrist link needs to be a link
+to which all these joints are attached (there may be fixed joints in-between the wrist link and the finger joints, but
+*no active joints!*).
+
+For the Jaco example, there is a launch file to run the conversion on the Jaco robot.
+You may inspect this launch file and adapt it for your robot.
 
 ``roslaunch urdf2graspit example_urdf2graspit_jaco.launch output_directory:=<your-output-directory>``
 
-You may inspect this launch file and adapt it for your robot.
+This will convert the robot and save the files in the specified output directory.
 
-[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspit.png|Jaco]]
 
-*Note:* The mesh of the Jaco does not perfectly fit at the base of the fingers.
-This is because adaptations had to be made to the model in order to more
-closely reflect the real robot. This should be updated some time.
+### Step 2 [optional]: Choose your contact points in the viewer
 
-### Step 3: Choose your contact points in the viewer
+The last step has converted the robot files including the meshes, but it has not
+created contact points yet. This requires an interactive selection by the user.
+You may skip this step, but it is recommended to generate contacts, because
+the grasp planner works a lot better with it.
+
+Start the interactive viewer:
+
+```
+rosrun urdf2graspit contacts_generator_node \
+    `rospack find <YOUR_ROBOT>_description`/urdf/<YOUR_ROBOT>.urdf \
+    <DESTINATION_FOLDER> <WRIST_LINK_NAME> <FINGER_JOINT_NAME1> <FINGER_JOINT_NAME2> ...
+```
+
+For the Jaco example, there is a launch file which you may use as a template for your own robot:
+
+``roslaunch urdf2graspit example_graspit_contacts_jaco.launch output_directory:=<your-output-directory>``
+
+*Tipp:* to change the filename of the generated contacts file
+(e.g. if you would like to generate several contact files), add the argument "filename".
+The specified file will be saved into ``<output_directory>/models/robots/<your_robot_name>/virtual``.
+
+```
+roslaunch urdf2graspit example_graspit_contacts_jaco.launch \
+    output_directory:=<your-output-directory> filename:=<filename>.vgr
+```
 
 The viewer will open in which you can see your converted hand model.
 Click on the mouse pointer (small arrow) on the right-hand pane to enable
 the contact point selection.
+
+[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspitMarkers.png|Jaco]]
 
 You can now select the contact points on the
 hand by clicking once on the hand surface where you want points to be added.
@@ -55,7 +87,6 @@ symbol again to enable the scene rotation mode.
 You may also want to click on the eye symbol (right-hand pane) first,
 to switch into object-centered camera mode.
 
-[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspitMarkers.png|Jaco]]
  
 Make sure you select good contact points on the fingers.
 You do not necessarily need many, usually around 3-6 contacts
@@ -65,10 +96,15 @@ There should be a few on each finger and some on the palm as well.
 When you are finshed, close the window (clicking on the "x"),
 and the GraspIt! files will be generated. 
 
-*Note:* If you did not have *roscore* running in another terminal,
-you may have to quit with [Ctrl+C]. The converter node has
-finished cleanly after the message "Cleaning up... Done."
-has been printed.
+*Notes:*
+
+* The mesh of the Jaco does not perfectly fit at the base of the fingers.
+    This is because adaptations had to be made to the model in order to more
+    closely reflect the real robot. This should be updated some time.
+* If you did not have *roscore* running in another terminal,
+    you may have to quit with [Ctrl+C]. The converter node has
+    finished cleanly after the message "Cleaning up... Done."
+    has been printed.
 
 
 ### Step 3: Inspect the results
