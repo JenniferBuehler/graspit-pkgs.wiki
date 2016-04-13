@@ -23,7 +23,7 @@ rosrun xacro xacro --inorder urdf/jaco_robot.urdf.xacro > urdf/jaco_robot.urdf
 You may also be interested in the package [urdf2inventor][urdf2inventor_wiki] which provides a viewer which can help
 you find the right link names on your robot URDF.
 
-### Step 1: Start the converter
+### Step 1: Convert the files 
  
 Run the conversion of your URDF file as follows:
 

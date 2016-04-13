@@ -50,14 +50,14 @@ Resources:
 
 * For understanding DH parameters, see [this video on youtube](https://www.youtube.com/watch?v=FO4v1gQNwIY).
 
+* This [documentation incl. video](http://www.tekkotsu.org/Kinematics.html) is helpful as well.
+
 * Software to play with the parameters [here](http://www.mrpt.org/download-mrpt/).
 
 * A PDF (lecture notes) with some information can be found [here](http://robotics.usc.edu/~aatrash/cs545/Lecture8.pdf).
 
-* [This](http://www.eng.utah.edu/~cs5310/chapter4.pdf) is also useful.
-
 * Also, the [wikipedia page](http://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters) is useful.
-But the [video](http://www.tekkotsu.org/Kinematics.html) provided (along with source code) I found a bit confusing, the lecture notes are clearer.
+
 
 
 # GraspIt! contacts
