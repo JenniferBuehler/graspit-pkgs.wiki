@@ -156,7 +156,7 @@ Run the planner node directly, specifying relevant parameters as arguments:
 
 You may inspect the inventor files:
 
-``rosrun inventor_viewer inventor_view <path-to-iv-file>``
+``rosrun urdf_viewer urdf_viewer_node <path-to-iv-file> --iv``
 
 or open the graspit simulator which you can use to open the world file:
 

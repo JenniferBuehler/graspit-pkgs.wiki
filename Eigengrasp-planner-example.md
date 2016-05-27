@@ -83,9 +83,10 @@ Open the world file you would like to inspect with *File -> Open*.
 You can learn more about the GraspIt! simulator in [the GraspIt! simulator tutorial][GraspItSimulator].
 
 Alternatively, you may open the *.iv* inventor files with any inventor file viewer of your choice.
-If you are using ROS, an example simple inventor viewer is available in the package [inventor_viewer][inventor_viewer]:
+If you are using ROS, an example simple inventor viewer is available in the package [urdf_viewer][urdf_viewer],
+you just need to pass the lag --iv to enable viewing an inventor file instead of a URDF:
 
-``rosrun inventor_viewer inventor_view <path-to-iv-file>``
+``rosrun urdf_viewer urdf_viewer_node <path-to-iv-file> --iv``
 
 ### Where to next?
 
@@ -114,4 +115,5 @@ If you are not using ROS, you may want to look at the [C++ API tutorial][APITuto
 [graspit_planner_jaco_example.launch]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/grasp_planning_graspit_ros/launch/graspit_planner_jaco_example.launch
 [graspit]: https://github.com/JenniferBuehler/graspit
 [SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt 
-[inventor_viewer]: TODO
+[urdf-tools-pkgs]: https://github.com/JenniferBuehler/urdf-tools-pkgs
+[urdf_viewer_wiki]: https://github.com/JenniferBuehler/urdf-tools-pkgs/wiki/urdf_viewer

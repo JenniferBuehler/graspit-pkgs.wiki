@@ -42,7 +42,8 @@ The following catkin packages are required:
 - [household_objects_database](http://wiki.ros.org/household_objects_database), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database)
 - [household_objects_database_msgs](http://wiki.ros.org/household_objects_database_msgs), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database_msgs)
 - [object_recognition_msgs](http://wiki.ros.org/object_recognition_msgs)
-- [urdf2inventor][urdf2inventor_wiki] and [architecture_binding][architecture_binding_wiki], both in repository [convenience-pkgs][convenience-pkgs]
+- [urdf2inventor][urdf2inventor_wiki] in repository [urdf-tools-pkgs][urdf-tools-pkgs]
+- [baselib_binding][baselib_binding_wiki] in repository [convenience-pkgs][convenience-pkgs]
 - [roslint](http://wiki.ros.org/roslint) (only while the packages are still in beta)
 - This repository itself: [graspit-pkgs](https://github.com/JenniferBuehler/graspit-pkgs)
 
@@ -50,12 +51,8 @@ If you would like to use the examples with the Jaco arm for the [urdf2graspit tu
 
 - [jaco-arm-pkgs][jaco-arm-pkgs]
 
-Further, if you would like to use the [simple inventor viewer][inventor_viewer] to view your
-results, you also need the following repository:
 
-- [inventor_viewer][inventor_viewer] 
-
-Please follow instructions in the [wiki of jaco-arm-pkgs][jaco-arm-pkgs-wiki] and [inventor_viewer][inventor_viewer_wiki] for installation instructions.
+Please follow instructions in the [wiki of jaco-arm-pkgs][jaco-arm-pkgs-wiki] and [urdf2inventor][urdf2inventor_wiki] for installation instructions.
 
 **Install mandatory dependencies**
 
@@ -90,10 +87,10 @@ ln -s <path to graspit-pkgs>
 
 *Important to know:* The library *libgrasp_planning_graspit.so* which is build here
 will conflict with the library built in [my graspit fork][graspit_fork], or the library
-built by the [original graspit code][graspit]. So if you
-have a copy of this fork, you may not link both of these libraries into the same target.
+built by the [original graspit code][graspit]. So you may not link both of these 
+libraries into the same target.    
 The reason for this is that the GraspIt! code is
-actually compiled statically into *libgrasp_planning_graspit*. There is a way around
+actually compiled statically into *libgrasp_planning_graspit.so*. There is a way around
 this, which is described in the instructions for 
 [building grasp_planning_graspit with cmake][install_only_cmake].
 
@@ -153,11 +150,10 @@ the documentation will install into the CATKIN_PACKAGE_SHARE_DESTINATION/doc des
 [urdf2graspit_tutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Conversion-with-urdf2graspit
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
 [jaco-arm-pkgs-wiki]: https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/
-[inventor_viewer]: https://github.com/JenniferBuehler/inventor_viewer 
-[inventor_viewer_wiki]: https://github.com/JenniferBuehler/inventor_viewer/wiki 
 [ivcon]: https://github.com/JenniferBuehler/ivcon
 [urdf2graspit CMakeLists.txt]: https://github.com/JenniferBuehler/graspit-pkgs/blob/master/urdf2graspit/CMakeLists.txt
-[urdf2inventor]: https://github.com/JenniferBuehler/convenience-pkgs/tree/master/urdf2inventor
-[urdf2inventor_wiki]: https://github.com/JenniferBuehler/convenience-pkgs/wiki/urdf2inventor
-[architecture_binding_wiki]: https://github.com/JenniferBuehler/convenience-pkgs/wiki/architecture_binding
+[baselib_binding_wiki]: https://github.com/JenniferBuehler/convenience-pkgs/wiki/baselib_binding
 [convenience-pkgs]: https://github.com/JenniferBuehler/convenience-pkgs
+[urdf-tools-pkgs]: https://github.com/JenniferBuehler/urdf-tools-pkgs
+[urdf2inventor]: https://github.com/JenniferBuehler/urdf-tools-pkgs/tree/master/urdf2inventor
+[urdf2inventor_wiki]: https://github.com/JenniferBuehler/urdf-tools-pkgs/wiki/urdf2inventor

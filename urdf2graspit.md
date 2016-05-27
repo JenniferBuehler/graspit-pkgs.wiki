@@ -98,5 +98,6 @@ In the *VGR* file which contains the contact points of a robot hand,  each point
 The code is in **beta/experimental** state so there are still improvements that can be made. Please refer to the issue trackers in this repository to see what is going to be worked on.
 
 
-[urdf2inventor_wiki]: https://github.com/JenniferBuehler/convenience-pkgs/wiki/urdf2inventor
-[urdf2inventor]: https://github.com/JenniferBuehler/convenience-pkgs/tree/master/urdf2inventor 
+[urdf-tools-pkgs]: https://github.com/JenniferBuehler/urdf-tools-pkgs
+[urdf2inventor]: https://github.com/JenniferBuehler/urdf-tools-pkgs/tree/master/urdf2inventor
+[urdf2inventor_wiki]: https://github.com/JenniferBuehler/urdf-tools-pkgs/wiki/urdf2inventor
