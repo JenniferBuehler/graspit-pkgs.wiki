@@ -48,7 +48,8 @@ When the planner is finished, you can find the graspit world files and the inven
 
 The executable *grasp_planning* has been installed with the [grasp_planning_graspit][grasp_planning_graspit] package.
 The following assumes that the *bin* directory of the installation is in your $PATH (the *lib* directory of the
-installation has to be in LD_LIBRARY_PATH):
+installation has to be in LD_LIBRARY_PATH), and you have set the GRASPIT environment variable to point at 
+the directory ``<path-to-jaco_graspit_sample>``:
 
 ``grasp_planning --help``
 

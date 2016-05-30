@@ -68,18 +68,6 @@ sudo apt-get install \
     ros-<distro>-roslint
 ```
 
-**Temporary step as of 27/05/2016**
-
-You will also need to add my fork of graspit to you catkin workspace:
-
-
-```
-cd <your-catkin-ws>/src
-git clone https://github.com/JenniferBuehler/graspit.git
-```
-
-This dependency will be removed within the next few days.
-
 **Install urdf-tools-pkgs, convenience-pkgs and graspit-pkgs**
 
 Add the following git repositories to your catkin workspace:
