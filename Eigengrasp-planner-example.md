@@ -78,7 +78,7 @@ which is the executable *graspit_simulator* which was installed with the
 
 Or if you are using ROS:
 
-``rosrun graspit graspit_simulator``
+``rosrun grasp_planning_graspit graspit_simulator``
 
 Open the world file you would like to inspect with *File -> Open*.
 You can learn more about the GraspIt! simulator in [the GraspIt! simulator tutorial][GraspItSimulator].
