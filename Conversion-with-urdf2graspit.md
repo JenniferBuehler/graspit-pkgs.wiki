@@ -33,9 +33,12 @@ rosrun urdf2graspit urdf2graspit_node \\
     <DESTINATION_FOLDER> <WRIST_LINK_NAME> <FINGER_JOINT_NAME1> <FINGER_JOINT_NAME2> ...
 ```
 
-The finger joint names have to be the root joints of the movable gippers, and the wrist link needs to be a link
+The finger joint names have to be the **root joints** of the movable gippers (not all finger joints!), and the wrist link needs to be a link
 to which all these joints are attached (there may be fixed joints in-between the wrist link and the finger joints, but
 *no active joints!*).
+
+For your own robot, you may find the package [urdf_viewer][urdf_viewer_wiki] useful to first see the URDF.
+When you click on a link, it will print the name of it in the terminal. It will also print all joint names.
 
 For the Jaco example, there is a launch file to run the conversion on the Jaco robot.
 You may inspect this launch file and adapt it for your robot.
@@ -43,6 +46,12 @@ You may inspect this launch file and adapt it for your robot.
 ``roslaunch urdf2graspit example_urdf2graspit_jaco.launch output_directory:=<your-output-directory>``
 
 This will convert the robot and save the files in the specified output directory.
+You may use this launch file as template to adjust it to your own robot.
+
+*Troubleshooting: Meshes look off in your robot*    
+If your robot meshes need to be rotated (you will notice if your robot looks "off" in the urdf_viewer), please refer
+to [this wiki page][mesh_rotation_wiki], you can use the same launch file arguments (``visual_corr_axis``) to
+rotate your meshes. You will need to do the same in the next step.
 
 
 ### Step 2 [optional]: Choose your contact points in the viewer
@@ -208,3 +217,5 @@ So the grasp planning results may not be optimal. See also notes about the conta
 [urdf-tools-pkgs]: https://github.com/JenniferBuehler/urdf-tools-pkgs
 [urdf2inventor]: https://github.com/JenniferBuehler/urdf-tools-pkgs/tree/master/urdf2inventor
 [urdf2inventor_wiki]: https://github.com/JenniferBuehler/urdf-tools-pkgs/wiki/urdf2inventor
+[urdf_viewer_wiki]: https://github.com/JenniferBuehler/urdf-tools-pkgs/wiki/urdf_viewer 
+[mesh_rotation_wiki]: https://github.com/JenniferBuehler/urdf-tools-pkgs/wiki/mesh_rotation
