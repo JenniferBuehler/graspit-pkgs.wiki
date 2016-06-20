@@ -28,10 +28,11 @@ Also see the paper *Dimensionality reduction for hand-independent dexterous robo
 
 The robot xml file which is created by urdf2graspit loads this Eigengrasp by default with your robot. If you open this robot (or the world file), you will be able to try out any changes you do to this eigengrasp file with the graspit simulator GUI. To try it out, go on ``Grasp --> Eigengrasp Interface``. Here you can use the slider to test the behaviour.
 
-As far as I understand now, an eigengrasp value is "a direction of motion in joint space". Values range between -1 and 1. This defines how fast the joints move
+As far as I understand now, an eigengrasp value is "a direction of motion in joint space". Values usually range between -1 and 1 but can also be greater/smaller. The values define how fast the joints move
 proportionally to each other.
 
-In the literature, an "EigenGrasp" is often referred to as "hand synergies". Essentially, an eigengrasp allows to change *one* value to make the *whole hand* do a grasp movement, hence this one value affects all the DOF's. You can see that for example in the DLR hand (coming with the GraspIt source), if you comment out the loading of the eigengrasp file in the robot file (DLR.xml) the *Eigengrasp Interface* will fall back to adjusting all single DOF's. If an eigengrasp is loaded, this interface provides *one* slider for each defined eigengrasp, and you can close the whole hand with it.
+In the literature, an "EigenGrasp" is often referred to as "hand synergies". Essentially, one eigengrasp allows to change *one* value to make the *whole hand* do a grasp movement, hence this one value affects all the hand DOFs. When defining an EigenGrasp, a value is assigned to each DOF, which reflects how much (and in which direction) this DOF moves when changing the "amplitude" (eg. with the slider in the *EigenGrasp Interface*) of the EigenGrasp. So the EigenGrasp essentially defines how all DOFs move relative to each other when changing the amplitude. 
+You can see that for example in the DLR hand (coming with the GraspIt source), if you comment out the loading of the eigengrasp file in the robot file (DLR.xml) the *Eigengrasp Interface* will fall back to adjusting all single DOFs. If an eigengrasp is loaded, this interface provides *one* slider for each defined eigengrasp, and you can close the whole hand with it.
 
 The *urdf2graspit* converter generates *one* eigengrasp which will move all joints in positive direction (1.0). For each robot, new eigengrasps can added individually. 
 This is more like a template which you probably need to adapt for your own robot.
