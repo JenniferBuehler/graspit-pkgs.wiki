@@ -221,7 +221,7 @@ Now, you may build the tutorial code:
 ```
 mkdir build
 cd build
-cmake -DGRASP_PLANNING_GRASPIT_PATH=<graspit-install-location>
+cmake -DCMAKE_PREFIX_PATH=<graspit-install-location>
 make
 make install
 ```
@@ -230,8 +230,7 @@ make install
 compile grasp_planning_graspit package, use the following cmake command instead:
 
 ```
-cmake -DGRASP_PLANNING_GRASPIT_PATH=<graspit-install-location> \
-      -DGRASPIT_PATH=<grasp_planning_graspit-install-location> ..
+cmake -DCMAKE_PREFIX_PATH=<graspit-install-location>;<grasp_planning_graspit-install-location> ..
 ```
 
 #### Step 6: Planner execution
