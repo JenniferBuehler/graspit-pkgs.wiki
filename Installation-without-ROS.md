@@ -43,11 +43,11 @@ sudo apt-get install \
 The library *libgrasp_planning_graspit.so* which is build in package
 [grasp_planning_graspit][grasp_planning_graspit] **includes all the GraspIt! code** by default.
 No headers or libraries from the original GraspIt! source are required.
-This also means that you should not link *libgrasp_planning_graspit.so* to 
+This also means that you should not link libgrasp_planning_graspit.so to 
 another library which links to original GraspIt! code already, such as 
 the library *libgraspit.so* built by my [graspit fork][graspit_fork].
-However, you may compile grasp_planning_graspit using *libgraspit.so* of my fork
-*instead* of compiling the whole GraspIt! code into *libgrasp_planning_graspit.so*. Please read the note below if you would like to do this.
+However, you may compile grasp_planning_graspit using libgraspit.so of my fork
+*instead* of compiling the whole GraspIt! code into libgrasp_planning_graspit.so. Please read the note below **before you compile** if you would like to do this.
 
 To compile grasp_planning_graspit with cmake:
 
