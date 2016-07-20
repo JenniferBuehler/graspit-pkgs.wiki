@@ -71,7 +71,7 @@ To avoid statically building the graspit code into *libgrasp_planning_graspit.so
 In this case you need to 
 (a) compile the [graspit fork][graspit_fork] separately and 
 (2) compile grasp_planning_graspit as above, but with cmake argument ``-DBUILD_GRASPIT:BOOL=false``, and additionally
-passing the install location of the graspit fork with the cmake agrument ``-DCMAKE_PREFIX_PATH=<graspit-install-location>``
+passing the install location of the graspit fork with the cmake agrument ``-DCMAKE_PREFIX_PATH=<graspit-install-location>``. Note that ``<graspit-install-location>`` is *not* the location where you cloned the graspit fork, but the location where you installed the code with ``make install``.
 
 
 ### Step 3. Setting up GraspIt!
