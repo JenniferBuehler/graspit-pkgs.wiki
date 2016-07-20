@@ -40,22 +40,6 @@ sudo apt-get install \
 
 ### Step 2. Building with cmake 
 
-The library *libgrasp_planning_graspit.so* which is build in package
-[grasp_planning_graspit][grasp_planning_graspit] **includes
-all the GraspIt! code** by default.
-No headers or libraries from the original GraspIt! source are
-required.
-This also means that you should not link *libgrasp_planning_graspit.so* to 
-another library which links to original GraspIt! code already, such as 
-the library *libgraspit.so* built by my [graspit fork][graspit_fork].
-However, you may compile this package using *libgraspit.so* of my fork
-*instead* of compiling the whole GraspIt! code into *libgrasp_planning_graspit.so*.
-In this case you need to (a) compile the [graspit fork][graspit_fork] separately and 
-(2) compile grasp_planning_graspit with cmake argument
-``-DBUILD_GRASPIT:BOOL=false``, and additionally
-passing the install location of the graspit fork with the
-cmake agrument ``-DGRASPIT_PATH=<graspit-install-location>``
-
 To compile grasp_planning_graspit with cmake:
 
 ```
@@ -68,10 +52,27 @@ make install
 ```
 
 The process may take a while because it compiles the complete GraspIt! source into
-a static library as well (unless you do ``-DBUILD_GRASPIT:BOOL=false`` as per comment above).
+a static library as well (unless you do ``-DBUILD_GRASPIT:BOOL=false`` which is optional and explained below).
 
 Do not forget to add your ``<install-location>/lib`` directory to your LD_LIBRARY_PATH,
 and you may also want to add ``<install-location>/bin`` to your PATH.
+
+*Important to know*    
+The library *libgrasp_planning_graspit.so* which is build in package
+[grasp_planning_graspit][grasp_planning_graspit] **includes all the GraspIt! code** by default.
+No headers or libraries from the original GraspIt! source are required.
+This also means that you should not link *libgrasp_planning_graspit.so* to 
+another library which links to original GraspIt! code already, such as 
+the library *libgraspit.so* built by my [graspit fork][graspit_fork].
+
+However, you may compile grasp_planning_graspit using *libgraspit.so* of my fork
+*instead* of compiling the whole GraspIt! code into *libgrasp_planning_graspit.so*.
+In this case you need to (a) compile the [graspit fork][graspit_fork] separately and 
+(2) compile grasp_planning_graspit with cmake argument
+``-DBUILD_GRASPIT:BOOL=false``, and additionally
+passing the install location of the graspit fork with the
+cmake agrument ``-DCMAKE_PREFIX_PATH=<graspit-install-location>``
+
 
 ### Step 3. Setting up GraspIt!
 
