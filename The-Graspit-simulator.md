@@ -1,11 +1,5 @@
 You can use the original GraspIt! simulator to inspect your graspit files and also to do the planning.
 
-The simulator compiles with the instructions on [the installation wiki page][Installation], in which
-case the executable is called *graspit_simulator_standalone* ("standalone" because it does not require
-graspit libraries).
-Or you may have the simulator installed on your system separately, e.g. compiled with the [graspit fork][graspit_fork],
-in which case the executable is named *graspit_simulator*.
-
 ### Setting up the simulator and files
 
 For instructions on how to set up the simulator, please refer to [the instruction on this wiki page][SetUpGraspit].
@@ -25,7 +19,7 @@ It is planned to provide other example hands.
 
 When using ROS, you may run the original simulator with
 
-``rosrun grasp_planning_graspit graspit_simulator_standalone``
+``rosrun grasp_planning_graspit graspit_simulator``
 
 Or if not using ROS, directly execute your simulator executable.
 
