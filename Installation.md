@@ -52,7 +52,7 @@ If you would like to use the examples with the Jaco arm for the [urdf2graspit tu
 - [jaco-arm-pkgs][jaco-arm-pkgs]
 
 
-Please follow instructions in the [wiki of jaco-arm-pkgs][jaco-arm-pkgs-wiki] and [urdf2inventor][urdf2inventor_wiki] for installation instructions.
+Please follow instructions in the [wiki of jaco-arm-pkgs][jaco-arm-pkgs-wiki] for installation instructions. You may find the wiki page for [urdf2inventor][urdf2inventor_wiki] useful as well.
 
 **Install mandatory dependencies**
 
