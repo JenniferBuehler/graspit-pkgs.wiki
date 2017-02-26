@@ -34,7 +34,7 @@ sudo apt-get install \
 
 ### Step 2. Install required catkin packages
 
-The following catkin packages are required:
+The following catkin packages are required (install command instructions below):
 
 - Standard ROS packages
 - [eigen\_conversions](http://wiki.ros.org/eigen_conversions)
@@ -88,8 +88,8 @@ ln -s <path to graspit-pkgs>
 ``` 
 
 *Important to know:* The library *libgrasp_planning_graspit.so* which is build here
-will conflict with the library built in [my graspit fork][graspit_fork], or the library
-built by the [original graspit code][graspit]. So you may not link both of these 
+will conflict with the library *libgraspit* built in [my graspit fork][graspit_fork] or by the library
+built by the [original graspit code][graspit]. So you may **not link both** of these 
 libraries into the same target.    
 The reason for this is that the GraspIt! code is
 actually compiled statically into *libgrasp_planning_graspit.so*. There is a way around
