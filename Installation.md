@@ -8,6 +8,8 @@ If you would like to use only the sub-package [grasp_planning_graspit][grasp_pla
 (option #2), please refer to the instructions the wiki page about 
 [building grasp_planning_graspit with cmake][install_only_cmake].
 
+*Important to know:* The packages rely on [my fork of graspit](https://github.com/JenniferBuehler/graspit) which is automatically cloned during installation. If you have installed a copy of the [official graspit](https://github.com/graspit-simulator/graspit) repository, keep this in mind in case you get conflicts.
+
 The installation as follows was tested on Ubuntu 14.04 with ROS Indigo and Jade.
 
 ### Step 1. Install required system packages
@@ -36,7 +38,7 @@ sudo apt-get install \
 
 The following catkin packages are required (install command instructions below):
 
-- Standard ROS packages
+- Standard ROS packages incl ``ros-<distro>-urdf`` (included if you installed full desktop version)
 - [eigen\_conversions](http://wiki.ros.org/eigen_conversions)
 - [manipulation\_msgs](http://wiki.ros.org/manipulation_msgs), see also [this git repo](https://github.com/ros-interactive-manipulation/manipulation_msgs.git)
 - [household_objects_database](http://wiki.ros.org/household_objects_database), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database)
@@ -60,6 +62,7 @@ On Ubuntu/debian, you may install the ROS packages using the package manager
 
 ```
 sudo apt-get install \
+    ros-<distro>-urdf \
     ros-<distro>-eigen-conversions \
     ros-<distro>-household-objects-database \
     ros-<distro>-household-objects-database-msgs \
