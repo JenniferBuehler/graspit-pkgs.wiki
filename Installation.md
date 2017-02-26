@@ -79,6 +79,12 @@ git clone https://github.com/JenniferBuehler/urdf-tools-pkgs.git
 git clone https://github.com/JenniferBuehler/graspit-pkgs.git
 ```
 
+and optionally for the Jaco:
+```
+sudo apt-get install ros-<distro>-gazebo-ros-control
+git clone git@github.com:JenniferBuehler/jaco-arm-pkgs.git
+```
+
 *Hint*: Alternatively to cloning the repositry directly into the catkin source folder, you
 may also clone the repositories elsewhere and then create a softlink to the main folders
 in your catkin source directory:    
