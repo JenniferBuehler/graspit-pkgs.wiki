@@ -43,6 +43,7 @@ The energy is a measure of the grasp quality.
 
 When the planner is finished, you can find the graspit world files and the inventor files in ``<your-results-directory>``.
 
+Note that the references to the robot files are absolute paths in the current version, so to view them in the simulator you will have to set the ``GRASPIT`` environment variable to empty so you can view the files. A future update will handle this issue.
 
 **(2) Without ROS**
 
@@ -67,6 +68,7 @@ The energy is a measure of the grasp quality.
 
 When the planner is finished, you can find the graspit world files and the inventor files in ``<your-results-directory>``.
 
+Note that the references to the robot files are absolute paths in the current version, so to view them in the simulator you will have to set the ``GRASPIT`` environment variable to empty so you can view the files. A future update will handle this issue.
 
 ### Inspect the results
 
