@@ -61,6 +61,8 @@ created contact points yet. This requires an interactive selection by the user.
 You may skip this step, but it is recommended to generate contacts, because
 the grasp planner works a lot better with it.
 
+Update: This can now also be done with the GraspIt! simulator, see [description in this issue](https://github.com/graspit-simulator/graspit/issues/126#issuecomment-325983510). If you want to use the contact point generator provided in this package, keep reading this section :)
+
 Start the interactive viewer:
 
 ```
