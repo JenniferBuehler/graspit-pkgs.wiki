@@ -81,7 +81,7 @@ The specified file will be saved into ``<output_directory>/models/robots/<your_r
 
 ```
 roslaunch urdf2graspit example_graspit_contacts_jaco.launch \
-    output_directory:=<your-output-directory> filename:=<filename>.vgr
+    output_directory:=<your-output-directory> filename:=<filename>.xml
 ```
 
 The viewer will open in which you can see your converted hand model.
@@ -126,7 +126,7 @@ The folder DESTINATION\_FOLDER will contain the following files and folders:
    - eigen: contains eigen.xml    
    - iv: contains all inventor geometry folders    
    - YOUR\_ROBOT.xml    
-   - virtual: contains contacts.vgr      
+   - virtual: contains contacts.xml      
 - worlds: 
     - YOUR\_ROBOT\_world.xml
 
