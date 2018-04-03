@@ -41,7 +41,6 @@ The following catkin packages are required (install command instructions below):
 - Standard ROS packages incl ``ros-<distro>-urdf`` (included if you installed full desktop version)
 - [eigen\_conversions](http://wiki.ros.org/eigen_conversions)
 - [manipulation\_msgs](http://wiki.ros.org/manipulation_msgs), see also [this git repo](https://github.com/ros-interactive-manipulation/manipulation_msgs.git)
-- [household_objects_database](http://wiki.ros.org/household_objects_database), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database)
 - [household_objects_database_msgs](http://wiki.ros.org/household_objects_database_msgs), see also [this git repo](https://github.com/ros-interactive-manipulation/household_objects_database_msgs)
 - [object_recognition_msgs](http://wiki.ros.org/object_recognition_msgs)
 - [urdf2inventor][urdf2inventor_wiki] in repository [urdf-tools-pkgs][urdf-tools-pkgs]
@@ -64,7 +63,6 @@ On Ubuntu/debian, you may install the ROS packages using the package manager
 sudo apt-get install \
     ros-<distro>-urdf \
     ros-<distro>-eigen-conversions \
-    ros-<distro>-household-objects-database \
     ros-<distro>-household-objects-database-msgs \
     ros-<distro>-manipulation-msgs \
     ros-<distro>-object-recognition-msgs \
