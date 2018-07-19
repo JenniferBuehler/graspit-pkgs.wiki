@@ -20,7 +20,7 @@ Following system libraries are required if you would like to use the specified p
 - Blas and Lapack (ubuntu packages *libblas-dev* and *liblapack-dev*)
 - QHull (ubuntu package libqhull-dev)
 - graspit (needs to be installed from source from [github.com/graspit-simulator/graspit](https://github.com/graspit-simulator/graspit))
--
+
 For example, if you are on Ubuntu/Debian, install them with:
 
 ```
