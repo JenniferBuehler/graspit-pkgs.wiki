@@ -17,17 +17,16 @@ It is planned to provide other example hands.
 
 ### Running the simulator and open the world
 
-When using ROS, you may run the original simulator with
+You may run the original simulator with
 
-``rosrun grasp_planning_graspit graspit_simulator``
-
-Or if not using ROS, directly execute your simulator executable.
+``graspit_simulator``
 
 To open the world, go to ``File -> Open`` (or click on the folder symbol) 
 and open the world file.
 
 For example, to load the world with the Jaco example set-up,
-open the [jaco_graspit_sample][jaco_graspit_sample]/worlds/jaco_robot_world.xml world file.
+open the [jaco_graspit_sample][jaco_graspit_sample]/worlds/jaco_robot_world.xml
+world file - make sure you first set the ``GRASPIT`` environment variable to the ``jaco_graspit_sample`` directory.
 
 [[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoSimulator.png|Jaco-in-simulator]]
 
@@ -68,6 +67,5 @@ the headless (no-GUI) variant to run the planner.
 [jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample
 [Installation]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation
 [APITutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/GraspIt-CPP-API-Tutorial
-[graspit_fork]: https://github.com/JenniferBuehler/graspit
 [SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt 
 [EigengraspPlannerTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Eigengrasp-planner-example

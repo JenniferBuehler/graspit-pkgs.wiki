@@ -160,8 +160,10 @@ You may inspect the inventor files:
 
 or open the graspit simulator which you can use to open the world file:
 
-``rosrun graspit graspit_simulator``
+``graspit_simulator``
 
+When using ``graspit_simulator``, you will have to set the ``GRASPIT`` variable to empty in the current terminal,
+because absolute paths are still used in the generated files.
 
 ### Where to next?
 

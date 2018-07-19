@@ -5,7 +5,7 @@ or if you want to load graspit *world files*, you will need to set up GraspIt!.
 
 You will need to create an environment variable called *GRASPIT* to point to the directory which contains
 your robot/object model files and the world files.
-You may find a set of ready-to use models in the [graspit][graspit_fork] repository, if you have it.
+You may find a set of ready-to use models in the ``graspit`` repository, if you have it.
 The package [jaco_graspit_sample][jaco_graspit_sample] also has example files for the Jaco robot, so you may
 choose this directory for *$GRASPIT*.
 
@@ -17,7 +17,7 @@ echo "export GRASPIT=<your-directory-of-choice>" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-If you chose the directory [graspit][graspit_fork] or [jaco_graspit_sample],
+If you chose the directory ``graspit`` or [jaco_graspit_sample],
 you will already have *models* and *worlds* directories.
 If you do not, first create the following directory structure:
 
@@ -110,6 +110,5 @@ ln -s `rospack find jaco_graspit_sample`/models/obstacles/
 You may now want to try the original GraspIt! simulator. Check out [this tutorial][GraspitSimulatorTutorial].
 
 
-[graspit_fork]: https://github.com/JenniferBuehler/graspit
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
 [jaco_graspit_sample]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/jaco_graspit_sample

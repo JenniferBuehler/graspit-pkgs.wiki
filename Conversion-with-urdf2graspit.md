@@ -41,7 +41,6 @@ For your own robot, you may find the package [urdf_viewer][urdf_viewer_wiki] use
 When you click on a link, it will print the name of it in the terminal. It will also print all joint names.
 
 For the Jaco example, there is a launch file to run the conversion on the Jaco robot.
-You may inspect this launch file and adapt it for your robot.
 
 ``roslaunch urdf2graspit example_urdf2graspit_jaco.launch output_directory:=<your-output-directory>``
 
@@ -70,6 +69,8 @@ rosrun urdf2graspit contacts_generator_node \
     `rospack find <YOUR_ROBOT>_description`/urdf/<YOUR_ROBOT>.urdf \
     <DESTINATION_FOLDER> <WRIST_LINK_NAME> <FINGER_JOINT_NAME1> <FINGER_JOINT_NAME2> ...
 ```
+the ``<DESTINATION_FOLDER>`` should be where you put the converted files in
+Step 1 if you want to contacts file to be put in this directory as well.
 
 For the Jaco example, there is a launch file which you may use as a template for your own robot:
 
@@ -135,7 +136,9 @@ as follows:
 
 [[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspitResultFiles.png|Jaco]]
 
-Before you can load your robot into the GraspIt! simulator GUI for inspection, you will also need to link the YOUR\_ROBOT folder in the $GRASPIT/models/robots folder:
+Before you can load your robot into the GraspIt! simulator GUI for inspection,
+you will also need to either set the ``$GRASPIT`` variable to our output
+directory, or link the ```YOUR\_ROBOT`` folder in the ``$GRASPIT/models/robots`` folder:
 
 ```
 cd $GRASPIT/models/robots
@@ -192,11 +195,7 @@ uncomment it in the world XML file and replace the filename with the object you 
 
 To inspect the hand, you can open your **world** file (YOUR\_ROBOT\_world.xml) from the GraspIt simulator. You can start the simulator with
 
-``rosrun graspit graspit_simulator``
-
-Or if you have compiled the simulator with the [grasp_planning_graspit][grasp_planning_graspit] package:
-
-``rosrun grasp_planning_graspit graspit_simulator_standalone``
+``graspit_simulator``
 
 [[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoUrdf2graspitSimulator.png|Jaco]]
 

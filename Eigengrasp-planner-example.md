@@ -14,7 +14,8 @@ For this tutorial you are going to be using the example graspit files for the Ki
 You can find them in the directory [jaco_graspit_sample][jaco_graspit_sample]. 
 
 *Important:* Make sure that you have set the *$GRASPIT* environment variable
-and added softlinks to the jaco graspit files as descibed in [the instruction on this wiki page][SetUpGraspit].
+to the ``jaco_graspit_sample`` directory, or added softlinks to the
+jaco graspit files as descibed in [the instruction on this wiki page][SetUpGraspit].
 
 ### Run the planner
 
@@ -50,7 +51,7 @@ Note that the references to the robot files are absolute paths in the current ve
 The executable *grasp_planning* has been installed with the [grasp_planning_graspit][grasp_planning_graspit] package.
 The following assumes that the *bin* directory of the installation is in your $PATH (the *lib* directory of the
 installation has to be in LD_LIBRARY_PATH), and you have set the GRASPIT environment variable to point at 
-the directory ``<path-to-jaco_graspit_sample>``:
+the directory ``jaco_graspit_sample``:
 
 ``grasp_planning --help``
 
@@ -68,8 +69,6 @@ The energy is a measure of the grasp quality.
 
 When the planner is finished, you can find the graspit world files and the inventor files in ``<your-results-directory>``.
 
-Note that the references to the robot files are absolute paths in the current version, so to view them in the simulator you will have to set the ``GRASPIT`` environment variable to empty so you can view the files. A future update will handle this issue.
-
 ### Inspect the results
 
 You can open the graspit world files with the graspit simulator
@@ -77,10 +76,6 @@ which is the executable *graspit_simulator* which was installed with the
 [graspit][graspit] package.
 
 ``graspit_simulator``
-
-Or if you are using ROS:
-
-``rosrun grasp_planning_graspit graspit_simulator``
 
 Open the world file you would like to inspect with *File -> Open*.
 You can learn more about the GraspIt! simulator in [the GraspIt! simulator tutorial][GraspItSimulator].

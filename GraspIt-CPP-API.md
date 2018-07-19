@@ -35,9 +35,7 @@ You may inspect the inventor files:
 
 or open the graspit simulator which you can use to open the world file:
 
-``rosrun grasp_planning_graspit graspit_simulator_standalone``
-
-*Note*: if you installed GraspIt! separately, the executable may be called *graspit_simulator* which then would be in package *graspit*.
+``graspit_simulator``
 
 For more instructions on how to use the original GraspIt! simulator, also refer to [this tutorial][graspit_simulator_tutorial].
 

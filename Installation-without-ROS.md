@@ -37,17 +37,22 @@ sudo apt-get install \
     libboost-program-options-dev
 ```
 
+You will also need to compile graspit from source from [github.com/graspit-simulator/graspit](https://github.com/graspit-simulator/graspit).
+
+Install graspit by following the standard cmake procedure:
+
+```
+git clone https://github.com/graspit-simulator/graspit.git
+cd graspit
+mkdir build
+cd build
+cmake ..
+make
+make install
+```
+
 
 ### Step 2. Building with cmake 
-
-The library *libgrasp_planning_graspit.so* which is build in package
-[grasp_planning_graspit][grasp_planning_graspit] **includes all the GraspIt! code** by default.
-No headers or libraries from the original GraspIt! source are required.
-This also means that you should not link libgrasp_planning_graspit.so to 
-another library which links to original GraspIt! code already, such as 
-the library *libgraspit.so* built by my [graspit fork][graspit_fork].
-However, you may compile grasp_planning_graspit using libgraspit.so of my fork
-*instead* of compiling the whole GraspIt! code into libgrasp_planning_graspit.so. Please read the note below **before you compile** if you would like to do this.
 
 To compile grasp_planning_graspit with cmake:
 
@@ -60,19 +65,8 @@ make
 make install
 ```
 
-The process may take a while because it compiles the complete GraspIt! source into
-a static library as well (unless you do ``-DBUILD_GRASPIT:BOOL=false`` which is optional and explained below).
-
 Do not forget to add your ``<install-location>/lib`` directory to your LD_LIBRARY_PATH,
 and you may also want to add ``<install-location>/bin`` to your PATH.
-
-*Alternative: Linking against external libgraspit.so*    
-To avoid statically building the graspit code into *libgrasp_planning_graspit.so*, you can link it against the *libgraspit.so* of my fork instead.
-In this case you need to 
-(a) compile the [graspit fork][graspit_fork] separately and 
-(2) compile grasp_planning_graspit as above, but with cmake argument ``-DBUILD_GRASPIT:BOOL=false``, and additionally
-passing the install location of the graspit fork with the cmake agrument ``-DCMAKE_PREFIX_PATH=<graspit-install-location>``. Note that ``<graspit-install-location>`` is *not* the location where you cloned the graspit fork, but the location where you installed the code with ``make install``.
-
 
 ### Step 3. Setting up GraspIt!
 
@@ -95,5 +89,4 @@ When installing the packages, the documentation will install into the SHARE dest
 [grasp_planning_graspit]: https://github.com/JenniferBuehler/graspit-pkgs/tree/master/grasp_planning_graspit
 [install_with_catkin]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Installation 
 [GraspitSimulatorTutorial]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/The-Graspit-simulator
-[graspit_fork]: https://github.com/JenniferBuehler/graspit
 [SetUpGraspit]: https://github.com/JenniferBuehler/graspit-pkgs/wiki/Setting-up-GraspIt 

@@ -1,6 +1,6 @@
 You have two options on how to use the packages provided:
 
-1. Install all included packages and compile with catkin
+1. Install all required packages and compile with catkin
 2. Build with cmake to use only the sub-package [grasp_planning_graspit][grasp_planning_graspit]
 
 This wiki page is going to focus on installing with ROS and catkin.
@@ -8,9 +8,7 @@ If you would like to use only the sub-package [grasp_planning_graspit][grasp_pla
 (option #2), please refer to the instructions the wiki page about 
 [building grasp_planning_graspit with cmake][install_only_cmake].
 
-*Important to know:* The packages rely on [my fork of graspit](https://github.com/JenniferBuehler/graspit) which is automatically cloned during installation. If you have installed a copy of the [official graspit](https://github.com/graspit-simulator/graspit) repository, keep this in mind in case you get conflicts.
-
-The installation as follows was tested on Ubuntu 14.04 with ROS Indigo and Jade.
+The installation as follows was tested on Ubuntu 14.04 with ROS Indigo, Jade and Kinetic.
 
 ### Step 1. Install required system packages
 
@@ -21,7 +19,8 @@ Following system libraries are required if you would like to use the specified p
 - Qt4 (ubuntu package *libqt4-dev*)
 - Blas and Lapack (ubuntu packages *libblas-dev* and *liblapack-dev*)
 - QHull (ubuntu package libqhull-dev)
-
+- graspit (needs to be installed from source from [github.com/graspit-simulator/graspit](https://github.com/graspit-simulator/graspit))
+-
 For example, if you are on Ubuntu/Debian, install them with:
 
 ```
@@ -32,6 +31,18 @@ sudo apt-get install \
     libblas-dev \
     liblapack-dev \
     libqhull-dev
+```
+
+Install graspit by following the standard cmake procedure:
+
+```
+git clone https://github.com/graspit-simulator/graspit.git
+cd graspit
+mkdir build
+cd build
+cmake ..
+make
+make install
 ```
 
 ### Step 2. Install required catkin packages
@@ -55,7 +66,7 @@ If you would like to use the examples with the Jaco arm for the [urdf2graspit tu
 
 Please follow instructions in the [wiki of jaco-arm-pkgs][jaco-arm-pkgs-wiki] for installation instructions. You may find the wiki page for [urdf2inventor][urdf2inventor_wiki] useful as well.
 
-**Install mandatory dependencies**
+**Install mandatory ROS dependencies**
 
 On Ubuntu/debian, you may install the ROS packages using the package manager
 
@@ -88,20 +99,12 @@ git clone git@github.com:JenniferBuehler/jaco-arm-pkgs.git
 
 *Hint*: Alternatively to cloning the repositry directly into the catkin source folder, you
 may also clone the repositories elsewhere and then create a softlink to the main folders
-in your catkin source directory:    
+in your catkin source directory:
+
 ```
 cd <your-catkin-ws>/src
 ln -s <path to graspit-pkgs>
 ``` 
-
-*Important to know:* The library *libgrasp_planning_graspit.so* which is build here
-will conflict with the library *libgraspit* built in [my graspit fork][graspit_fork] or by the library
-built by the [original graspit code][graspit]. So you may **not link both** of these 
-libraries into the same target.    
-The reason for this is that the GraspIt! code is
-actually compiled statically into *libgrasp_planning_graspit.so*. There is a way around
-this, which is described in the instructions for 
-[building grasp_planning_graspit with cmake][install_only_cmake].
 
 **Compile**
  
@@ -137,7 +140,6 @@ When installing the packages with *catkin_make install*,
 the documentation will install into the CATKIN_PACKAGE_SHARE_DESTINATION/doc destination.
 
 [graspit]: https://github.com/graspit-simulator/graspit
-[graspit_fork]: https://github.com/JenniferBuehler/graspit
 [ros_control]: http://wiki.ros.org/ros_control
 [gazebo_ros_control]: http://wiki.ros.org/gazebo_ros_control
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
