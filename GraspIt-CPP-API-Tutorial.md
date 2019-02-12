@@ -49,7 +49,7 @@ We will use the implementation of GraspItSceneManager which does
 not require running a GUI:
 
 ```cpp
-    #include <grasp_planning_graspit/GraspItSceneManagerNoGui.h>
+    #include <grasp_planning_graspit/GraspItSceneManagerHeadless.h>
     #include <grasp_planning_graspit/EigenGraspPlanner.h>
     #include <grasp_planning_graspit/EigenGraspResult.h>
 ```
@@ -59,7 +59,7 @@ be maintained with a shared pointer:
 
 ```cpp
     // Create the graspit world manager.
-    SHARED_PTR<GraspIt::GraspItSceneManager> graspitMgr(new GraspIt::GraspItSceneManagerNoGui());
+    SHARED_PTR<GraspIt::GraspItSceneManager> graspitMgr(new GraspIt::GraspItSceneManagerHeadless());
 ```
 
 #### Step 2: Loading the GraspIt world.
