@@ -236,10 +236,11 @@ Run the planning on a world file and specify the output directory for the result
 
 For example, use the Jaco hand:
 
-``export GRASPIT=`rospack find jaco_graspit_sample` ``
-
 ``./simple_planning_tutorial `rospack find jaco_graspit_sample`/worlds/jaco_robot_world.xml <output-directory>``
 
+Don't forget to set your GRASPIt environment variable to `jaco_graspit_sample` first, e.g. when using ROS:
+
+``export GRASPIT=`rospack find jaco_graspit_sample` ``
 
 ### Source code of this tutorial
 
