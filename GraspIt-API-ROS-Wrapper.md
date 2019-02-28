@@ -133,6 +133,7 @@ of your object was 2 (should have resulted from launch file in step 3).
 Because the [manipulation_msgs/GraspPlanning.srv][GraspPlanning.srv]
 message is used, which refers to objects with an ID and to robots with names,
 we have to refer to the robot and object accordingly.
+UPDATE: See also issue #41: this will be changed as soon as issue #32 is fully completed.
  
 Start the planning process with:
 
