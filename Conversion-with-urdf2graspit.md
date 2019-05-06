@@ -142,14 +142,14 @@ directory, or link the ```YOUR\_ROBOT`` folder in the ``$GRASPIT/models/robots``
 
 ```
 cd $GRASPIT/models/robots
-ls -s <path-to-YOUR_ROBOT-folder>
+ln -s <path-to-YOUR_ROBOT-folder>
 ```
 
 And also link the generated world file:
 
 ```
 cd $GRASPIT/worlds
-ls -s <path-to-worlds>/YOUR_ROBOT_world.xml
+ln -s <path-to-worlds>/YOUR_ROBOT_world.xml
 ```
 
 For example, for the Jaco robot the commands expand to:
