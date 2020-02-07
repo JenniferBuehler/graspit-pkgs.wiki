@@ -124,6 +124,7 @@ Follow the instructions on [this wiki page][SetUpGraspit].
 You can generate doxygen documentation for the following packages:
 
 ```
+sudo apt install ros-melodic-rosdoc-lite
 catkin_make grasp_planning_graspit_doc
 catkin_make grasp_planning_graspit_ros_doc
 ```
