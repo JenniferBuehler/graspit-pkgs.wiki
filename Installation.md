@@ -1,3 +1,13 @@
+# Disclaimer
+
+There has not been support for Qt5 in GraspIt yet. Please check with [issue #174](https://github.com/graspit-simulator/graspit/issues/174) in the GraspIt repo for updates.
+
+This means that if you are using **Ubuntu 20.04**, where support for Qt4 has been removed, you cannot use GraspIt as of yet.
+While it is possible to install Qt4 (see e.g. [this post](https://askubuntu.com/questions/1234786/qt4-libqt4-in-ubuntu-20-04)), the next hindrance is lacking support for the required SoQt4.
+If you happen to have an update on this matter, please open an issue and let me know.
+
+# Installation
+ 
 You have two options on how to use the packages provided:
 
 1. Install all required packages and compile with catkin
