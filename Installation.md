@@ -67,7 +67,7 @@ The following catkin packages are required (install command instructions below):
 - [roslint](http://wiki.ros.org/roslint) (only while the packages are still in beta)
 - This repository itself: [graspit-pkgs](https://github.com/JenniferBuehler/graspit-pkgs)
 
-If you would like to use the examples with the Jaco arm for the [urdf2graspit tutorial][urdf2graspit_tutorial], you will also need this repository:
+If you would like to use the examples with the Jaco arm for the [urdf2graspit tutorial][urdf2graspit_tutorial], you will also need this repository (and the dependencies for it, check the install instructions on the wiki):
 
 - [jaco-arm-pkgs][jaco-arm-pkgs]
 
